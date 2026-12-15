@@ -1633,12 +1633,12 @@
      "fall": "Fly Bike kündigt einem Mitarbeiter, ohne vorher den Betriebsrat anzuhören.",
      "frage": "Was folgt daraus?",
      "optionen": [
-      "Die Kündigung kann unwirksam sein",
+      "Die Kündigung ist unwirksam",
       "Der Betriebsrat wird aufgelöst",
       "Nichts, die Anhörung ist freiwillig"
      ],
      "richtig": 0,
-     "erklaerung": "Vor jeder Kündigung muss der Betriebsrat angehört werden, sonst kann sie unwirksam sein."
+     "erklaerung": "Ohne vorherige Anhörung des Betriebsrats ist eine Kündigung unwirksam (§ 102 BetrVG)."
     },
     {
      "id": "e08",
@@ -2120,7 +2120,7 @@
   },
   {
    "b": "Anhörung",
-   "t": "Der Arbeitgeber muss den Betriebsrat vor jeder Kündigung informieren und ihm Gelegenheit zur Stellungnahme geben (§ 102 BetrVG).",
+   "t": "Der Arbeitgeber muss den Betriebsrat vor jeder Kündigung informieren und ihm Gelegenheit zur Stellungnahme geben (§ 102 BetrVG). Ohne Anhörung ist die Kündigung unwirksam.",
    "auch": [
     "anhören",
     "angehört"
