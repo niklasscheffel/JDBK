@@ -1,0 +1,2149 @@
+{
+ "app": {
+  "name": "Denkhappen HF 5 Personal",
+  "kurz": "HF 5",
+  "kuerzel": "hf5bwl",
+  "beschreibung": "Lern-App HF 5 Personal (BWL): Arbeitsvertrag, Entgelt, Sozialversicherung, Kündigung, Betriebsrat, Weiterbildung",
+  "bossMin": 0
+ },
+ "level": [
+  [
+   0,
+   "Praktikant:in"
+  ],
+  [
+   100,
+   "Azubi 1. Lehrjahr"
+  ],
+  [
+   300,
+   "Azubi 2. Lehrjahr"
+  ],
+  [
+   600,
+   "Azubi 3. Lehrjahr"
+  ],
+  [
+   1000,
+   "Personalsachbearbeitung"
+  ],
+  [
+   1500,
+   "Entgelt-Profi"
+  ],
+  [
+   2200,
+   "Arbeitsrecht-Profi"
+  ],
+  [
+   3000,
+   "Personalreferent:in"
+  ],
+  [
+   4000,
+   "Teamleitung Personal"
+  ],
+  [
+   5500,
+   "Personalleitung"
+  ],
+  [
+   7500,
+   "HR-Legende"
+  ]
+ ],
+ "bosse": [
+  {
+   "id": "boss",
+   "name": "Bossrunde HF 5",
+   "bereiche": [
+    "vertrag",
+    "entgelt",
+    "sozial",
+    "kuendigung",
+    "betriebsrat",
+    "weiterbildung"
+   ]
+  }
+ ],
+ "klausur": [
+  {
+   "titel": "Nachweisgesetz",
+   "quelle": "Lernseite 07 · Fall 1",
+   "punkte": "",
+   "frage": "Ben beginnt am 01.08. seine neue Stelle. Sein Arbeitgeber hat ihm bisher keine Informationen zur Arbeitszeit und zum Gehalt schriftlich gegeben.\n1. Welches Gesetz ist hier besonders wichtig?\n2. Bis wann müssen diese Angaben vorliegen?",
+   "loesung": "1. Das Nachweisgesetz (NachwG). Es verpflichtet den Arbeitgeber, die wesentlichen Vertragsbedingungen schriftlich festzuhalten und dem Arbeitnehmer auszuhändigen.\n2. Spätestens am ersten Arbeitstag."
+  },
+  {
+   "titel": "Probezeit in der Ausbildung",
+   "quelle": "Lernseite 07 · Fall 2",
+   "punkte": "",
+   "frage": "Tim ist Auszubildender. Seine Probezeit soll sechs Monate dauern. Prüfe, ob diese Vereinbarung zulässig ist, und begründe deine Entscheidung.",
+   "loesung": "Die Vereinbarung ist nicht zulässig. In der Berufsausbildung dauert die Probezeit mindestens einen Monat und höchstens vier Monate. Sechs Monate überschreiten die zulässige Höchstdauer."
+  },
+  {
+   "titel": "Befristung per Handschlag",
+   "quelle": "Lernseite 07 · Aufgabe 5",
+   "punkte": "",
+   "frage": "Osman fängt am 01.09. in der Montage an. Er und der Werkstattleiter haben mündlich per Handschlag vereinbart, dass der Vertrag zunächst auf ein Jahr befristet ist. Prüfe, ob die Befristung wirksam ist, und begründe deine Entscheidung.",
+   "loesung": "Die Befristung ist unwirksam. Eine Befristung muss vor Arbeitsantritt schriftlich vereinbart werden. Eine mündliche Absprache reicht nicht. Folge: Der Arbeitsvertrag gilt als unbefristet geschlossen."
+  },
+  {
+   "titel": "Sozialversicherungsbeiträge",
+   "quelle": "Lernseite 08c · Aufgabe 2",
+   "punkte": "",
+   "frage": "Berechne die Arbeitnehmeranteile zur Kranken-, Pflege-, Renten- und Arbeitslosenversicherung für Merve Genc (Bruttogehalt 3.850,00 €) und ermittle die Summe.\nSätze laut Lernseite: KV 8,75 %, PV 1,8 %, RV 9,3 %, AV 1,3 %.",
+   "loesung": "KV: 3.850,00 € × 8,75 % = 336,88 €\nPV: 3.850,00 € × 1,80 % = 69,30 €\nRV: 3.850,00 € × 9,30 % = 358,05 €\nAV: 3.850,00 € × 1,30 % = 50,05 €\nSumme: 814,28 €"
+  },
+  {
+   "titel": "Steuern aus der Tabelle ablesen",
+   "quelle": "Lernseite 08b · Aufgabe 1",
+   "punkte": "",
+   "frage": "Monatstabelle 2026, Brutto 4.250 €:\nSteuerklasse I: Lohnsteuer 588,08 €, Kirchensteuer bei 0 Kinderfreibeträgen 52,92 €\nSteuerklasse III: Lohnsteuer 251,83 €, Kirchensteuer bei 1 Kinderfreibetrag 6,19 €\nSteuerklasse IV: Lohnsteuer 588,08 €, Kirchensteuer bei 0 Kinderfreibeträgen 52,92 €\nSoli fällt in dieser Zeile nicht an.\nErmittle die steuerlichen Abzüge für Theo (ledig, katholisch, Klasse I), Aylin (verheiratet, keine Konfession, Klasse IV) und Ivan (verheiratet, keine Konfession, Klasse III, 1 Kinderfreibetrag).",
+   "loesung": "Theo: Lohnsteuer 588,08 €, Kirchensteuer 52,92 €\nAylin: Lohnsteuer 588,08 €, keine Kirchensteuer\nIvan: Lohnsteuer 251,83 €, keine Kirchensteuer\nSoli: bei allen 0 €"
+  },
+  {
+   "titel": "Belastung oder Absicherung?",
+   "quelle": "Lernseite 09a · Expertenaufgabe",
+   "punkte": "",
+   "frage": "Viele junge Menschen sehen die Abzüge auf ihrer Gehaltsabrechnung kritisch. Diskutiere: Sind die Beiträge zur Sozialversicherung eher eine finanzielle Belastung oder eine wichtige Absicherung? Begründe deine Meinung mit Beispielen aus mindestens drei verschiedenen Sozialversicherungen.",
+   "loesung": "Belastung: Die Beiträge verringern das Nettoeinkommen.\nAbsicherung, zum Beispiel:\nKrankenversicherung zahlt Arzt, Medikamente, Krankenhaus.\nArbeitslosenversicherung zahlt Arbeitslosengeld und hilft bei der Jobsuche.\nRentenversicherung sichert Einkommen im Alter und bei Erwerbsminderung.\nFazit: Für viele überwiegt der Schutz vor Risiken, die jede Person treffen können. Andere Meinungen sind möglich, wenn sie begründet sind."
+  },
+  {
+   "titel": "Anlageentscheidung für Amir",
+   "quelle": "Lernseite 09c · Aufgabe 2",
+   "punkte": "",
+   "frage": "Amir (18) möchte nach seiner Ausbildung monatlich 150 € (1.800 € im Jahr) sparen. Vielleicht möchte er mit 28 eine Weltreise machen oder ein kleines Café eröffnen.\n1. Wie viel Grundzulage bekäme er im Altersvorsorgedepot, und wie hoch wäre die jährliche Sparsumme?\n2. Welche Anlageform passt besser? Begründe mit zwei Kriterien.",
+   "loesung": "1. 540 € Grundzulage, insgesamt 2.340 € im Jahr (Werte laut Lernseite).\n2. Das freie Depot passt besser.\nVerfügbarkeit: Mit 28 kommt er im freien Depot jederzeit an sein Geld, im Altersvorsorgedepot wäre es bis 65 gebunden, und bei vorzeitiger Entnahme gehen die Zulagen verloren.\nRenditechance: Beide legen am Kapitalmarkt an, er verzichtet also auf keine Chancen.\nAuch eine Aufteilung auf beide Depots ist mit guter Begründung möglich."
+  },
+  {
+   "titel": "Abgeltungsteuer",
+   "quelle": "Lernseite 09c · Aufgabe 3",
+   "punkte": "",
+   "frage": "Amir hat mit seinem freien Depot in einem Jahr 1.600,00 € Gewinn gemacht. Ihm steht ein Sparer-Pauschbetrag von 1.000,00 € zu, die Abgeltungsteuer beträgt 25 %.\n1. Welcher Gewinn muss versteuert werden?\n2. Wie viel Abgeltungsteuer zahlt Amir?\n3. Wie hoch ist sein Gewinn nach Steuern?",
+   "loesung": "1. 1.600,00 € − 1.000,00 € = 600,00 €\n2. 600,00 € × 25 % = 150,00 €\n3. 1.600,00 € − 150,00 € = 1.450,00 €"
+  },
+  {
+   "titel": "Fallanalyse Fly Bike",
+   "quelle": "Lernseite 10 · Aufgabe 5",
+   "punkte": "",
+   "frage": "Der Großauftrag eines wichtigen Kunden wird teilweise storniert. Dadurch sinkt der Personalbedarf, und einige Arbeitsplätze sollen abgebaut werden.\na) Welche Kündigungsart kommt am ehesten infrage?\nb) Begründe mit mindestens zwei Argumenten.\nc) Nenne zwei Regelungen, die das Unternehmen vor einer Kündigung beachten muss.",
+   "loesung": "a) Betriebsbedingte Kündigung.\nb) Der Grund liegt im Unternehmen und nicht im Verhalten oder in der Person. Die wirtschaftliche Lage führt dazu, dass Arbeitsplätze wegfallen.\nc) Zum Beispiel: Sozialauswahl durchführen, Betriebsrat anhören, besonderen Kündigungsschutz beachten, Kündigungsfrist einhalten, Schriftform."
+  },
+  {
+   "titel": "Besonderer Kündigungsschutz",
+   "quelle": "Lernseite 10 · Aufgabe 6",
+   "punkte": "",
+   "frage": "Wer genießt besonderen Kündigungsschutz? Erläutere kurz.\nFrau Meier: schwanger im 5. Monat\nHerr Klein: schwerbehindert mit 60 % GdB, seit 5 Monaten im Betrieb\nFrau Özal: seit einem Jahr im Betriebsrat\nHerr Czech: hat Elternzeit beantragt, die in 4 Wochen beginnt",
+   "loesung": "Frau Meier: ja, weil sie schwanger ist.\nHerr Klein: nein, der Schutz für Schwerbehinderte greift erst nach sechs Monaten im Betrieb.\nFrau Özal: ja, als Betriebsratsmitglied.\nHerr Czech: ja, weil er Elternzeit beantragt hat."
+  },
+  {
+   "titel": "Sozialauswahl",
+   "quelle": "Lernseite 10 · Beispiel Sozialauswahl",
+   "punkte": "",
+   "frage": "Fly Bike muss wegen Auftragsrückgangs einer von drei vergleichbaren Personen betriebsbedingt kündigen.\nFrau Müller: 5 Jahre im Betrieb, 2 Kinder, nicht schwerbehindert\nHerr Schmidt: 15 Jahre im Betrieb, keine Kinder, schwerbehindert\nFrau Becker: 10 Jahre im Betrieb, 1 Kind, nicht schwerbehindert\nWer sollte nach der Sozialauswahl gekündigt werden? Begründe.",
+   "loesung": "Herr Schmidt ist wegen Schwerbehinderung, Alter und langer Betriebszugehörigkeit am meisten schutzwürdig.\nFrau Müller ist am jüngsten und am kürzesten im Betrieb, hat aber zwei Kinder. Frau Becker ist länger im Betrieb und hat ein Kind.\nDie Entscheidung fällt wahrscheinlich auf Frau Müller. Eine andere Gewichtung der Unterhaltspflichten ist mit Begründung vertretbar."
+  },
+  {
+   "titel": "Berufsbegleitend studieren?",
+   "quelle": "Lernseite 12 · Aufgabe 1",
+   "punkte": "",
+   "frage": "Einige junge Angestellte bei Fly Bike sagen: „Ein berufsbegleitendes Studium ist doch verrückt. Da hat man ja gar kein Leben mehr.“\nWäge je zwei Vorteile und zwei Nachteile dieser Studienform ab und beurteile, ob du dir diesen Weg vorstellen könntest.",
+   "loesung": "Vorteile zum Beispiel: Gehalt läuft weiter, Berufspraxis und Arbeitsplatz bleiben, Gelerntes direkt im Job anwendbar, anerkannter Bachelor.\nNachteile zum Beispiel: lange Dauer, Doppelbelastung am Abend und Wochenende, weniger Freizeit.\nDie eigene Beurteilung ist frei, sie muss sich aber auf die genannten Vor- und Nachteile stützen."
+  }
+ ],
+ "themen": [
+  {
+   "id": "vertrag",
+   "titel": "A Arbeitsvertrag",
+   "beschreibung": "Wie ein Arbeitsvertrag entsteht, was drinsteht und wann er schriftlich sein muss.",
+   "kannSaetze": [
+    "Ich kann erklären, wie ein Arbeitsvertrag zustande kommt und welche Pflichten sich daraus für die Vertragsparteien ergeben.",
+    "Ich kann erklären, in welchem Fall ein schriftlicher Arbeitsvertrag erforderlich ist und bis wann er dann vorliegen muss.",
+    "Ich kann benennen, welche wesentlichen Inhalte in einem Arbeitsvertrag geregelt sein sollten.",
+    "Ich kann die Ausbildungsdauer einer dualen Berufsausbildung sowie die maximale Probezeit in einer Ausbildung benennen. (Bei normalen Arbeitsverträgen kann die Probezeit individuell vereinbart werden.)",
+    "Ich kann erklären, warum ein befristeter Arbeitsvertrag zwingend vor Arbeitsantritt schriftlich abgeschlossen werden muss, und die Rechtsfolge bei einer rein mündlichen Befristung nennen."
+   ],
+   "karten": [
+    {
+     "id": "a01",
+     "typ": "wisch",
+     "kann": 1,
+     "aussage": "Ein Arbeitsvertrag muss immer schriftlich geschlossen werden.",
+     "wahr": false,
+     "erklaerung": "Ein Arbeitsvertrag kann auch mündlich geschlossen werden, zum Beispiel per Handschlag."
+    },
+    {
+     "id": "a02",
+     "typ": "koerbe",
+     "kann": 1,
+     "frage": "Wessen Pflicht ist das?",
+     "koerbe": [
+      "Arbeitnehmer",
+      "Arbeitgeber"
+     ],
+     "begriffe": [
+      [
+       "Weisungen befolgen",
+       0
+      ],
+      [
+       "Vergütung zahlen",
+       1
+      ],
+      [
+       "Arbeitsmittel sorgfältig behandeln",
+       0
+      ],
+      [
+       "für sichere Arbeitsbedingungen sorgen",
+       1
+      ],
+      [
+       "Geschäftsgeheimnisse wahren",
+       0
+      ],
+      [
+       "den Arbeitnehmer beschäftigen",
+       1
+      ]
+     ]
+    },
+    {
+     "id": "a03",
+     "typ": "folge",
+     "kann": 1,
+     "fall": "Ben erzählt in einem privaten Video, welche Fahrräder Fly Bike nächstes Jahr neu herausbringt.",
+     "frage": "Gegen welche Pflicht verstößt Ben?",
+     "optionen": [
+      "Betriebs- und Geschäftsgeheimnisse wahren",
+      "Arbeitsmittel sorgfältig behandeln",
+      "Weisungen des Arbeitgebers befolgen"
+     ],
+     "richtig": 0,
+     "erklaerung": "Interne Pläne des Unternehmens sind Geschäftsgeheimnisse und dürfen nicht öffentlich gemacht werden."
+    },
+    {
+     "id": "a04",
+     "typ": "wahl",
+     "kann": 1,
+     "frage": "Welches Gesetz enthält die wichtigsten Regeln zum Arbeitsvertrag?",
+     "optionen": [
+      "Bürgerliches Gesetzbuch (BGB)",
+      "Handelsgesetzbuch (HGB)",
+      "Betriebsverfassungsgesetz (BetrVG)"
+     ],
+     "richtig": 0,
+     "erklaerung": "Die Grundregeln zum Arbeitsvertrag stehen im BGB, weitere Regeln zum Beispiel im Nachweisgesetz."
+    },
+    {
+     "id": "a05",
+     "typ": "istdas",
+     "kann": 2,
+     "fall": "Ben beginnt am 1. August. Bis zum 31. Juli hat er nichts Schriftliches zu Arbeitszeit und Gehalt bekommen.",
+     "frage": "Hat der Arbeitgeber schon gegen das Nachweisgesetz verstoßen?",
+     "optionen": [
+      "Nein, die Frist ist der erste Arbeitstag",
+      "Ja, die Angaben müssen bei der Zusage vorliegen",
+      "Nein, die Angaben sind nicht vorgeschrieben"
+     ],
+     "richtig": 0,
+     "erklaerung": "Namen der Vertragsparteien, Arbeitszeit und Arbeitsentgelt müssen spätestens am ersten Arbeitstag schriftlich vorliegen."
+    },
+    {
+     "id": "a06",
+     "typ": "luecke",
+     "kann": 2,
+     "text": "Das {Nachweisgesetz} verpflichtet den Arbeitgeber, die wesentlichen Vertragsbedingungen schriftlich festzuhalten.",
+     "ablenker": [
+      "Kündigungsschutzgesetz",
+      "Berufsbildungsgesetz",
+      "Betriebsverfassungsgesetz"
+     ],
+     "erklaerung": "Das Nachweisgesetz (NachwG) regelt, welche Vertragsbedingungen schriftlich vorliegen müssen."
+    },
+    {
+     "id": "a07",
+     "typ": "blitz",
+     "kann": 2,
+     "frage": "Bis wann müssen Arbeitszeit und Arbeitsentgelt schriftlich vorliegen?",
+     "antwort": "Spätestens am ersten Arbeitstag.",
+     "kontrolle": {
+      "optionen": [
+       "Am ersten Arbeitstag",
+       "Nach der Probezeit",
+       "Innerhalb eines Jahres"
+      ],
+      "richtig": 0
+     }
+    },
+    {
+     "id": "a08",
+     "typ": "ausreisser",
+     "kann": 3,
+     "frage": "Was gehört nicht zu den typischen Inhalten eines Arbeitsvertrags?",
+     "begriffe": [
+      "Lieblingsessen des Arbeitnehmers",
+      "Arbeitsort",
+      "Urlaubsanspruch",
+      "Kündigungsfristen"
+     ],
+     "richtig": 0,
+     "erklaerung": "Ein Arbeitsvertrag regelt das Arbeitsverhältnis, zum Beispiel Ort, Zeit, Vergütung, Urlaub und Fristen."
+    },
+    {
+     "id": "a09",
+     "typ": "wahl",
+     "kann": 3,
+     "frage": "Welcher Inhalt sagt, was Ben bei Fly Bike tun soll?",
+     "optionen": [
+      "Tätigkeitsbeschreibung",
+      "Kündigungsfrist",
+      "Hinweis auf den Tarifvertrag"
+     ],
+     "richtig": 0,
+     "erklaerung": "Die Tätigkeitsbeschreibung legt fest, welche Aufgaben der Arbeitnehmer übernimmt."
+    },
+    {
+     "id": "a10",
+     "typ": "wisch",
+     "kann": 3,
+     "aussage": "Alle Rechte und Pflichten müssen ausdrücklich im Arbeitsvertrag stehen.",
+     "wahr": false,
+     "erklaerung": "Viele Regeln ergeben sich schon aus Gesetzen oder Tarifverträgen und gelten auch ohne Vertragsklausel."
+    },
+    {
+     "id": "a11",
+     "typ": "istdas",
+     "kann": 4,
+     "fall": "Tims Ausbildungsvertrag sieht eine Probezeit von sechs Monaten vor.",
+     "frage": "Ist diese Vereinbarung zulässig?",
+     "optionen": [
+      "Nein, höchstens vier Monate sind erlaubt",
+      "Ja, die Probezeit ist frei wählbar",
+      "Ja, sechs Monate sind die Regel"
+     ],
+     "richtig": 0,
+     "erklaerung": "In der Ausbildung dauert die Probezeit mindestens einen und höchstens vier Monate."
+    },
+    {
+     "id": "a12",
+     "typ": "wahl",
+     "kann": 4,
+     "frage": "Wie lange dauert eine duale Berufsausbildung in der Regel?",
+     "optionen": [
+      "zwischen zwei und dreieinhalb Jahren",
+      "immer genau drei Jahre",
+      "zwischen sechs und zwölf Monaten"
+     ],
+     "richtig": 0,
+     "erklaerung": "Die genaue Dauer steht in der Ausbildungsordnung des jeweiligen Berufs."
+    },
+    {
+     "id": "a13",
+     "typ": "warum",
+     "kann": 4,
+     "frage": "Kann ein Ausbildungsverhältnis in der Probezeit ohne Angabe von Gründen beendet werden?",
+     "optionen": [
+      "Ja",
+      "Nein"
+     ],
+     "richtig": 0,
+     "gruende": [
+      "Beide Seiten sollen prüfen können, ob sie zueinander passen.",
+      "Nur der Betrieb darf in der Probezeit kündigen.",
+      "In der Probezeit gilt der Ausbildungsvertrag noch nicht."
+     ],
+     "grundRichtig": 0,
+     "erklaerung": "Die Probezeit dient dem gegenseitigen Kennenlernen, deshalb ist die Beendigung ohne Gründe möglich."
+    },
+    {
+     "id": "a14",
+     "typ": "folge",
+     "kann": 5,
+     "fall": "Osman und der Werkstattleiter vereinbaren per Handschlag eine Befristung auf ein Jahr. Osman beginnt am 1. September.",
+     "frage": "Was folgt daraus?",
+     "optionen": [
+      "Der Vertrag gilt als unbefristet",
+      "Der Vertrag ist komplett unwirksam",
+      "Die Befristung gilt trotzdem"
+     ],
+     "richtig": 0,
+     "erklaerung": "Eine Befristung braucht die Schriftform, ohne sie gilt der Arbeitsvertrag als auf unbestimmte Zeit geschlossen."
+    },
+    {
+     "id": "a15",
+     "typ": "warum",
+     "kann": 5,
+     "frage": "Muss eine Befristung schon vor dem ersten Arbeitstag schriftlich vorliegen?",
+     "optionen": [
+      "Ja",
+      "Nein"
+     ],
+     "richtig": 0,
+     "gruende": [
+      "Sonst beginnt die Arbeit ohne wirksame Befristung und der Vertrag ist unbefristet.",
+      "Sonst darf der Arbeitnehmer nicht anfangen zu arbeiten.",
+      "Sonst muss der Betriebsrat neu gewählt werden."
+     ],
+     "grundRichtig": 0,
+     "erklaerung": "Wird die Befristung erst nachträglich unterschrieben, ist sie unwirksam und der Vertrag bleibt unbefristet."
+    },
+    {
+     "id": "a16",
+     "typ": "wisch",
+     "kann": 5,
+     "aussage": "Ein unbefristeter Arbeitsvertrag kann mündlich wirksam geschlossen werden.",
+     "wahr": true,
+     "erklaerung": "Nur die Befristung braucht die Schriftform, der Arbeitsvertrag an sich nicht."
+    }
+   ]
+  },
+  {
+   "id": "entgelt",
+   "titel": "B Entgeltabrechnung",
+   "beschreibung": "Vom Brutto zum Überweisungsbetrag: Steuern, Sozialversicherung und Abzüge.",
+   "kannSaetze": [
+    "Ich kann eine Entgeltabrechnung lesen und die verschiedenen Elemente benennen (Informationen zum Arbeitnehmer: Steuerklasse, Steuerfreibeträge, Kirchensteuer/steuerliche Abzüge/Abzüge Sozialversicherung).",
+    "Ich kann den Unterschied zwischen Brutto- und Nettoentgelt erklären.",
+    "Ich kann die Bedeutung der einzelnen Steuerklassen erklären und fallbezogen entscheiden, in welcher Steuerklasse sich jemand befindet.",
+    "Ich kann Lohnsteuer, Solidaritätszuschlag und Kirchensteuer für einen Arbeitnehmer mithilfe der Lohnsteuertabelle ermitteln.",
+    "Ich kann die Sozialversicherungsbeiträge für einen Arbeitnehmer ermitteln. Sozialversicherungsbeitragssätze und Beitragsbemessungsgrenzen sind dabei vorgegeben.",
+    "Ich kann für einen Arbeitnehmer eine komplette Entgeltabrechnung erstellen."
+   ],
+   "karten": [
+    {
+     "id": "b01",
+     "typ": "koerbe",
+     "kann": 1,
+     "frage": "Steuerlicher Abzug oder Sozialversicherung?",
+     "koerbe": [
+      "steuerlicher Abzug",
+      "Sozialversicherung"
+     ],
+     "begriffe": [
+      [
+       "Lohnsteuer",
+       0
+      ],
+      [
+       "Krankenversicherung",
+       1
+      ],
+      [
+       "Kirchensteuer",
+       0
+      ],
+      [
+       "Rentenversicherung",
+       1
+      ],
+      [
+       "Solidaritätszuschlag",
+       0
+      ],
+      [
+       "Arbeitslosenversicherung",
+       1
+      ]
+     ]
+    },
+    {
+     "id": "b02",
+     "typ": "wahl",
+     "kann": 1,
+     "frage": "Welche Angabe gehört zu den Informationen über den Arbeitnehmer?",
+     "optionen": [
+      "Steuerklasse",
+      "Lohnsteuer",
+      "Überweisungsbetrag"
+     ],
+     "richtig": 0,
+     "erklaerung": "Steuerklasse, Kinderfreibeträge und Konfession stehen oben und bestimmen die Abzüge."
+    },
+    {
+     "id": "b03",
+     "typ": "paare",
+     "kann": 1,
+     "frage": "Ordne die Posten der Entgeltabrechnung zu.",
+     "paare": [
+      [
+       "vermögenswirksames Sparen",
+       "privater Abzug nach dem Netto"
+      ],
+      [
+       "Sonderzahlung",
+       "zusätzliches Geld wie ein Bonus"
+      ],
+      [
+       "Kirchensteuer",
+       "steuerlicher Abzug"
+      ],
+      [
+       "Pflegeversicherung",
+       "Sozialversicherungsbeitrag"
+      ]
+     ]
+    },
+    {
+     "id": "b04",
+     "typ": "wahl",
+     "kann": 2,
+     "frage": "Was ist das Nettoentgelt?",
+     "optionen": [
+      "Brutto minus Steuern und Sozialversicherung",
+      "Gehalt plus Sonderzahlungen",
+      "der Betrag vor allen Abzügen"
+     ],
+     "richtig": 0,
+     "erklaerung": "Netto bleibt übrig, wenn steuerliche Abzüge und Sozialversicherungsbeiträge abgezogen sind."
+    },
+    {
+     "id": "b05",
+     "typ": "wisch",
+     "kann": 2,
+     "aussage": "Das Nettoentgelt ist immer kleiner als das Bruttoentgelt.",
+     "wahr": true,
+     "erklaerung": "Vom Brutto werden mindestens die Sozialversicherungsbeiträge abgezogen, also bleibt weniger übrig."
+    },
+    {
+     "id": "b06",
+     "typ": "istdas",
+     "kann": 2,
+     "fall": "Ilay arbeitet in der Produktion und wird nach geleisteten Stunden bezahlt. Sein Betrag schwankt jeden Monat.",
+     "frage": "Bekommt Ilay Lohn oder Gehalt?",
+     "optionen": [
+      "Lohn",
+      "Gehalt"
+     ],
+     "richtig": 0,
+     "erklaerung": "Lohn wird nach Zeit oder Leistung berechnet und schwankt, Gehalt ist ein fester Monatsbetrag."
+    },
+    {
+     "id": "b07",
+     "typ": "paare",
+     "kann": 3,
+     "frage": "Ordne die Steuerklassen zu.",
+     "paare": [
+      [
+       "Steuerklasse I",
+       "ledig"
+      ],
+      [
+       "Steuerklasse II",
+       "alleinerziehend"
+      ],
+      [
+       "Steuerklasse IV",
+       "verheiratet, ähnliches Einkommen"
+      ],
+      [
+       "Steuerklasse VI",
+       "Zweitjob"
+      ]
+     ]
+    },
+    {
+     "id": "b08",
+     "typ": "istdas",
+     "kann": 3,
+     "fall": "Frau Steffes ist verheiratet und verdient deutlich mehr als ihr Ehemann.",
+     "frage": "Welche Steuerklasse passt zu Frau Steffes?",
+     "optionen": [
+      "III",
+      "V",
+      "I"
+     ],
+     "richtig": 0,
+     "erklaerung": "Bei Ehepaaren mit ungleichem Einkommen hat die Person mit dem höheren Einkommen meist Klasse III, die andere Klasse V."
+    },
+    {
+     "id": "b09",
+     "typ": "istdas",
+     "kann": 3,
+     "fall": "Herr Gilles arbeitet Vollzeit im Versand und hat am Wochenende einen zweiten Job im Fahrradladen.",
+     "frage": "Welche Steuerklasse gilt für den zweiten Job?",
+     "optionen": [
+      "VI",
+      "II",
+      "IV"
+     ],
+     "richtig": 0,
+     "erklaerung": "Für jedes weitere Arbeitsverhältnis neben dem Hauptjob gilt Steuerklasse VI."
+    },
+    {
+     "id": "b10",
+     "typ": "wahl",
+     "kann": 3,
+     "frage": "Welche Steuerklasse hat Lea, 24, ledig, mit ihrer kleinen Tochter allein?",
+     "optionen": [
+      "II",
+      "I",
+      "III"
+     ],
+     "richtig": 0,
+     "erklaerung": "Alleinerziehende haben Steuerklasse II und zahlen dadurch etwas weniger Lohnsteuer."
+    },
+    {
+     "id": "b11",
+     "typ": "wahl",
+     "kann": 4,
+     "fall": "Monatstabelle 2026, Brutto 4.250 €, Steuerklasse I: Lohnsteuer 588,08 €. Kirchensteuer bei 0 / 0,5 / 1 Kinderfreibetrag: 52,92 € / 41,71 € / 31,11 €.",
+     "frage": "Theo ist ledig, katholisch, ohne Kinder. Wie hoch ist seine Kirchensteuer?",
+     "optionen": [
+      "52,92 €",
+      "41,71 €",
+      "31,11 €"
+     ],
+     "richtig": 0,
+     "erklaerung": "Ohne Kinderfreibetrag gilt die Spalte 0, also 52,92 €."
+    },
+    {
+     "id": "b12",
+     "typ": "folge",
+     "kann": 4,
+     "fall": "Monatstabelle 2026, Brutto 4.250 €. Lohnsteuer: Steuerklasse I 588,08 €, III 251,83 €, IV 588,08 €, V 1.030,83 €.",
+     "frage": "Aylin ist verheiratet, hat Steuerklasse IV und keine Konfession. Was wird steuerlich abgezogen?",
+     "optionen": [
+      "588,08 € Lohnsteuer, keine Kirchensteuer",
+      "251,83 € Lohnsteuer, keine Kirchensteuer",
+      "588,08 € Lohnsteuer plus Kirchensteuer"
+     ],
+     "richtig": 0,
+     "erklaerung": "Klasse IV hat hier dieselbe Lohnsteuer wie Klasse I, und ohne Konfession fällt keine Kirchensteuer an."
+    },
+    {
+     "id": "b13",
+     "typ": "folge",
+     "kann": 4,
+     "fall": "Monatstabelle 2026, Brutto 8.028 €, Steuerklasse I: Lohnsteuer 1.824,50 €. Soli bei 0 Kinderfreibeträgen 15,31 €, bei 0,5 Kinderfreibeträgen 0 €.",
+     "frage": "Frau Steffes hat 0,5 Kinderfreibeträge. Wie viel Soli zahlt sie?",
+     "optionen": [
+      "0 €",
+      "15,31 €",
+      "1.824,50 €"
+     ],
+     "richtig": 0,
+     "erklaerung": "Mit 0,5 Kinderfreibeträgen zeigt die Tabelle keinen Soli, er fällt also weg."
+    },
+    {
+     "id": "b14",
+     "typ": "folge",
+     "kann": 4,
+     "fall": "Monatstabelle 2026, Brutto 4.250 €, Steuerklasse I: Lohnsteuer 588,08 €, egal wie viele Kinderfreibeträge. Kirchensteuer: 52,92 € ohne, 31,11 € mit 1 Kinderfreibetrag.",
+     "frage": "Wo wirken Kinderfreibeträge in dieser Tabelle?",
+     "optionen": [
+      "bei Kirchensteuer und Soli",
+      "nur bei der Lohnsteuer",
+      "bei der Sozialversicherung"
+     ],
+     "richtig": 0,
+     "erklaerung": "Die Lohnsteuer steht nur einmal je Steuerklasse, Spalten für Kinderfreibeträge gibt es nur bei Soli und Kirchensteuer."
+    },
+    {
+     "id": "b15",
+     "typ": "blitz",
+     "kann": 4,
+     "frage": "Welche drei Angaben brauchst du, um Steuern in der Lohnsteuertabelle abzulesen, außer dem Brutto?",
+     "antwort": "Steuerklasse, Kinderfreibeträge und Konfession.",
+     "kontrolle": {
+      "optionen": [
+       "Steuerklasse, Kinderfreibeträge, Konfession",
+       "Alter, Wohnort, Krankenkasse",
+       "Urlaubstage, Probezeit, Arbeitsort"
+      ],
+      "richtig": 0
+     }
+    },
+    {
+     "id": "b16",
+     "typ": "wahl",
+     "kann": 5,
+     "frage": "Brutto 3.000 €, Rentenversicherung 9,3 % Arbeitnehmeranteil. Wie hoch ist der Beitrag?",
+     "optionen": [
+      "279,00 €",
+      "262,50 €",
+      "558,00 €"
+     ],
+     "richtig": 0,
+     "erklaerung": "3.000 € × 9,3 % = 279,00 €."
+    },
+    {
+     "id": "b17",
+     "typ": "wahl",
+     "kann": 5,
+     "frage": "Brutto 2.000 €, Krankenversicherung 8,75 % Arbeitnehmeranteil. Wie hoch ist der Beitrag?",
+     "optionen": [
+      "175,00 €",
+      "87,50 €",
+      "186,00 €"
+     ],
+     "richtig": 0,
+     "erklaerung": "2.000 € × 8,75 % = 175,00 €."
+    },
+    {
+     "id": "b18",
+     "typ": "folge",
+     "kann": 5,
+     "fall": "Merve ist 25 und kinderlos. Pflegeversicherung: 1,8 % Arbeitnehmeranteil, für Kinderlose ab 23 zusätzlich 0,6 %.",
+     "frage": "Welcher Satz gilt für Merve?",
+     "optionen": [
+      "2,4 %",
+      "1,8 %",
+      "0,6 %"
+     ],
+     "richtig": 0,
+     "erklaerung": "Kinderlose ab 23 zahlen den Zuschlag von 0,6 %, also 1,8 % + 0,6 % = 2,4 %."
+    },
+    {
+     "id": "b19",
+     "typ": "warum",
+     "kann": 5,
+     "frage": "Zahlt jemand mit einem Gehalt über der Beitragsbemessungsgrenze Beiträge auf das ganze Gehalt?",
+     "optionen": [
+      "Nein",
+      "Ja"
+     ],
+     "richtig": 0,
+     "gruende": [
+      "Beiträge werden nur bis zur Beitragsbemessungsgrenze berechnet.",
+      "Über der Grenze zahlt der Arbeitgeber alles allein.",
+      "Über der Grenze ist man nicht mehr versichert."
+     ],
+     "grundRichtig": 0,
+     "erklaerung": "Der Teil des Gehalts über der Grenze bleibt beitragsfrei."
+    },
+    {
+     "id": "b20",
+     "typ": "reihenfolge",
+     "kann": 6,
+     "frage": "Bring die Zeilen der Entgeltabrechnung in die richtige Reihenfolge.",
+     "schritte": [
+      "Gehalt plus vermögenswirksame Leistungen und Sonderzahlungen",
+      "sozialversicherungspflichtiges Bruttoentgelt",
+      "minus steuerliche Abzüge und Sozialversicherung",
+      "Nettoentgelt",
+      "minus private Abzüge, dann Überweisungsbetrag"
+     ]
+    },
+    {
+     "id": "b21",
+     "typ": "luecke",
+     "kann": 6,
+     "text": "Nettoentgelt minus vermögenswirksames Sparen und Vorschuss ergibt den {Überweisungsbetrag}.",
+     "ablenker": [
+      "Bruttoentgelt",
+      "Steuerfreibetrag"
+     ],
+     "erklaerung": "Der Überweisungsbetrag ist das, was am Ende auf dem Konto ankommt."
+    },
+    {
+     "id": "b22",
+     "typ": "folge",
+     "kann": 6,
+     "fall": "Ben bekommt 3.800 € Gehalt und einen Bonus von 1.000 €. Vermögenswirksame Leistungen gibt es nicht.",
+     "frage": "Wie hoch ist sein sozialversicherungspflichtiges Brutto?",
+     "optionen": [
+      "4.800 €",
+      "3.800 €",
+      "2.800 €"
+     ],
+     "richtig": 0,
+     "erklaerung": "Sonderzahlungen wie ein Bonus gehören zum Brutto: 3.800 € + 1.000 € = 4.800 €."
+    },
+    {
+     "id": "b23",
+     "typ": "wisch",
+     "kann": 6,
+     "aussage": "Vermögenswirksames Sparen wird erst nach dem Nettoentgelt abgezogen.",
+     "wahr": true,
+     "erklaerung": "Es ist ein privater Abzug und mindert nur den Überweisungsbetrag."
+    }
+   ]
+  },
+  {
+   "id": "sozial",
+   "titel": "C Sozialversicherung und Altersvorsorge",
+   "beschreibung": "Fünf Versicherungen, der Generationenvertrag und wie du selbst fürs Alter vorsorgst.",
+   "kannSaetze": [
+    "Ich kann die 5 Säulen der gesetzlichen Sozialversicherung nennen, deren Sinn erklären und den jeweiligen Versicherungsträger nennen.",
+    "Ich kann die Begriffe Solidaritätsprinzip und Generationenvertrag im Rahmen des geltenden gesetzlichen Sozialversicherungssystems in Deutschland erklären.",
+    "Ich kann erklären, was der demografische Wandel bedeutet (niedrige Geburtenrate, steigende Lebenserwartung) und wie sich dadurch das Verhältnis zwischen Beitragszahlern und Rentenbeziehern verändert.",
+    "Ich kann weitere Kostentreiber für die Sozialversicherungen nennen (z. B. medizinischer Fortschritt, steigender Pflegebedarf).",
+    "Ich kann staatliche Maßnahmen zur Sicherung der Finanzierung des Sozialversicherungssystems (Erhöhung der Sozialversicherungsbeiträge, Anhebung des Renteneintrittsalters, höhere Steuerzuschüsse des Staates und stärkere Förderung privater Vorsorge) nennen und erläutern.",
+    "Ich kann die drei Schichten der Altersvorsorge (gesetzliche Rente, staatlich geförderte Vorsorge, ungeförderte private Vorsorge) voneinander abgrenzen.",
+    "Ich kann das Altersvorsorgedepot und ein freies Wertpapierdepot anhand fester Kriterien (Anlageformen, staatliche Zulagen, Verfügbarkeit/Liquidität, Steuern und Renditechance) vergleichen.",
+    "Ich kann die Höhe der Abgeltungsteuer berechnen."
+   ],
+   "karten": [
+    {
+     "id": "c01",
+     "typ": "paare",
+     "kann": 1,
+     "frage": "Welche Versicherung hilft?",
+     "paare": [
+      [
+       "Lungenentzündung im Krankenhaus",
+       "Krankenversicherung"
+      ],
+      [
+       "Unfall auf dem Weg zur Arbeit",
+       "Unfallversicherung"
+      ],
+      [
+       "Jobverlust nach Auftragsrückgang",
+       "Arbeitslosenversicherung"
+      ],
+      [
+       "Hilfe im Alltag nach Schlaganfall",
+       "Pflegeversicherung"
+      ]
+     ]
+    },
+    {
+     "id": "c02",
+     "typ": "paare",
+     "kann": 1,
+     "frage": "Ordne die Träger zu.",
+     "paare": [
+      [
+       "Rentenversicherung",
+       "Deutsche Rentenversicherung"
+      ],
+      [
+       "Arbeitslosenversicherung",
+       "Bundesagentur für Arbeit"
+      ],
+      [
+       "Unfallversicherung",
+       "Berufsgenossenschaft"
+      ],
+      [
+       "Krankenversicherung",
+       "Krankenkasse"
+      ]
+     ]
+    },
+    {
+     "id": "c03",
+     "typ": "istdas",
+     "kann": 1,
+     "fall": "Tobias rutscht in der Montagehalle beim Tragen eines Fahrradrahmens aus und verletzt sich am Knie.",
+     "frage": "Welche Versicherung zahlt Behandlung und Reha?",
+     "optionen": [
+      "Unfallversicherung",
+      "Krankenversicherung",
+      "Pflegeversicherung"
+     ],
+     "richtig": 0,
+     "erklaerung": "Bei Arbeits- und Wegeunfällen ist die gesetzliche Unfallversicherung zuständig."
+    },
+    {
+     "id": "c04",
+     "typ": "wisch",
+     "kann": 1,
+     "aussage": "Die Beiträge zur Unfallversicherung zahlt allein der Arbeitgeber.",
+     "wahr": true,
+     "erklaerung": "Deshalb taucht die Unfallversicherung auf der Entgeltabrechnung des Arbeitnehmers nicht auf."
+    },
+    {
+     "id": "c05",
+     "typ": "wahl",
+     "kann": 2,
+     "frage": "Was beschreibt den Generationenvertrag richtig?",
+     "optionen": [
+      "Heutige Beschäftigte zahlen die heutigen Renten",
+      "Jeder spart seine eigene Rente an",
+      "Die Rente wird nur aus Steuern bezahlt"
+     ],
+     "richtig": 0,
+     "erklaerung": "Die Beiträge der Beschäftigten werden direkt an die heutigen Rentnerinnen und Rentner ausgezahlt."
+    },
+    {
+     "id": "c06",
+     "typ": "luecke",
+     "kann": 2,
+     "text": "Viele zahlen ein, damit die unterstützt werden, die gerade Hilfe brauchen. Das ist das {Solidarprinzip}.",
+     "ablenker": [
+      "Leistungsprinzip",
+      "Generationenvertrag"
+     ],
+     "erklaerung": "Beim Solidarprinzip tragen alle gemeinsam die Risiken Einzelner."
+    },
+    {
+     "id": "c07",
+     "typ": "warum",
+     "kann": 2,
+     "frage": "Zahlt Ilay mit seinem Beitrag zur Rentenversicherung seine eigene spätere Rente an?",
+     "optionen": [
+      "Nein",
+      "Ja"
+     ],
+     "richtig": 0,
+     "gruende": [
+      "Sein Beitrag finanziert die Renten von heute, seine Rente zahlen später die Jüngeren.",
+      "Sein Beitrag wird für ihn auf einem eigenen Konto angelegt.",
+      "Rentenbeiträge zahlt nur der Arbeitgeber."
+     ],
+     "grundRichtig": 0,
+     "erklaerung": "Die gesetzliche Rente funktioniert über den Generationenvertrag und nicht über Ansparen."
+    },
+    {
+     "id": "c08",
+     "typ": "folge",
+     "kann": 3,
+     "fall": "Die Geburtenrate ist seit Jahren niedrig, und die Menschen leben immer länger.",
+     "frage": "Was folgt daraus für die Rentenversicherung?",
+     "optionen": [
+      "Weniger Beitragszahler für mehr Rentner",
+      "Mehr Beitragszahler für weniger Rentner",
+      "Die Beiträge können sinken"
+     ],
+     "richtig": 0,
+     "erklaerung": "Weniger Junge zahlen ein, und mehr Ältere beziehen länger Rente."
+    },
+    {
+     "id": "c09",
+     "typ": "wisch",
+     "kann": 3,
+     "aussage": "Weil die Lebenserwartung steigt, werden Renten über einen längeren Zeitraum ausgezahlt.",
+     "wahr": true,
+     "erklaerung": "Wer länger lebt, bezieht auch länger Rente, das kostet die Rentenversicherung mehr."
+    },
+    {
+     "id": "c10",
+     "typ": "ausreisser",
+     "kann": 3,
+     "frage": "Was gehört nicht zum demografischen Wandel in Deutschland?",
+     "begriffe": [
+      "stark steigende Geburtenrate",
+      "niedrige Geburtenrate",
+      "steigende Lebenserwartung",
+      "mehr Rentenbezieher"
+     ],
+     "richtig": 0,
+     "erklaerung": "Die Geburtenrate ist seit Jahren niedrig, nicht steigend."
+    },
+    {
+     "id": "c11",
+     "typ": "wahl",
+     "kann": 4,
+     "frage": "Welcher Kostentreiber belastet vor allem die Krankenversicherung?",
+     "optionen": [
+      "medizinischer Fortschritt",
+      "sinkende Lebenserwartung",
+      "weniger Pflegebedarf"
+     ],
+     "richtig": 0,
+     "erklaerung": "Neue Behandlungen und Medikamente verbessern die Versorgung, sind aber oft teurer."
+    },
+    {
+     "id": "c12",
+     "typ": "wisch",
+     "kann": 4,
+     "aussage": "Durch den medizinischen Fortschritt sinken die Kosten der Krankenversicherung deutlich.",
+     "wahr": false,
+     "erklaerung": "Medizinischer Fortschritt führt meist zu höheren Behandlungskosten."
+    },
+    {
+     "id": "c13",
+     "typ": "istdas",
+     "kann": 4,
+     "fall": "Immer mehr sehr alte Menschen brauchen Unterstützung durch einen Pflegedienst.",
+     "frage": "Welche Versicherung wird dadurch vor allem teurer?",
+     "optionen": [
+      "Pflegeversicherung",
+      "Arbeitslosenversicherung",
+      "Unfallversicherung"
+     ],
+     "richtig": 0,
+     "erklaerung": "Steigender Pflegebedarf ist ein Kostentreiber der Pflegeversicherung."
+    },
+    {
+     "id": "c14",
+     "typ": "ausreisser",
+     "kann": 5,
+     "frage": "Was ist keine staatliche Maßnahme zur Sicherung der Sozialversicherung?",
+     "begriffe": [
+      "Senkung aller Beiträge",
+      "höherer Steuerzuschuss",
+      "späterer Renteneintritt",
+      "Förderung privater Vorsorge"
+     ],
+     "richtig": 0,
+     "erklaerung": "Niedrigere Beiträge würden die Finanzierungslücke vergrößern statt schließen."
+    },
+    {
+     "id": "c15",
+     "typ": "folge",
+     "kann": 5,
+     "fall": "Der Staat hebt das Renteneintrittsalter an.",
+     "frage": "Wie hilft das der Rentenversicherung?",
+     "optionen": [
+      "Länger Beiträge, kürzer Rente",
+      "Mehr Kinder werden geboren",
+      "Die Arbeitgeber zahlen alles"
+     ],
+     "richtig": 0,
+     "erklaerung": "Wer später in Rente geht, zahlt länger ein und bezieht kürzer Rente."
+    },
+    {
+     "id": "c16",
+     "typ": "koerbe",
+     "kann": 5,
+     "frage": "Wer trägt die Kosten der Maßnahme?",
+     "koerbe": [
+      "vor allem Beschäftigte",
+      "vor allem alle Steuerzahler"
+     ],
+     "begriffe": [
+      [
+       "höhere Sozialversicherungsbeiträge",
+       0
+      ],
+      [
+       "höherer Steuerzuschuss des Staates",
+       1
+      ],
+      [
+       "späterer Renteneintritt",
+       0
+      ],
+      [
+       "staatliche Zulagen für private Vorsorge",
+       1
+      ]
+     ]
+    },
+    {
+     "id": "c17",
+     "typ": "paare",
+     "kann": 6,
+     "frage": "Ordne die Schichten der Altersvorsorge zu.",
+     "paare": [
+      [
+       "Schicht 1",
+       "gesetzliche Rente"
+      ],
+      [
+       "Schicht 2",
+       "staatlich gefördert, z. B. Altersvorsorgedepot"
+      ],
+      [
+       "Schicht 3",
+       "privat ohne Förderung, z. B. freies Depot"
+      ]
+     ]
+    },
+    {
+     "id": "c18",
+     "typ": "istdas",
+     "kann": 6,
+     "fall": "Sina legt jeden Monat 50 € über eine Broker-App in einem ETF an. Zulagen bekommt sie keine.",
+     "frage": "Zu welcher Schicht gehört das?",
+     "optionen": [
+      "Schicht 3",
+      "Schicht 2",
+      "Schicht 1"
+     ],
+     "richtig": 0,
+     "erklaerung": "Ein freies Depot ohne staatliche Förderung ist ungeförderte private Vorsorge."
+    },
+    {
+     "id": "c19",
+     "typ": "warum",
+     "kann": 6,
+     "frage": "Reicht die gesetzliche Rente allein, um den Lebensstandard im Alter zu halten?",
+     "optionen": [
+      "Nein",
+      "Ja"
+     ],
+     "richtig": 0,
+     "gruende": [
+      "Durch den demografischen Wandel zahlen immer weniger für immer mehr Rentner.",
+      "Die gesetzliche Rente wird bald abgeschafft.",
+      "Die gesetzliche Rente gibt es nur für Beamte."
+     ],
+     "grundRichtig": 0,
+     "erklaerung": "Deshalb gibt es Schicht 2 und 3, um die Lücke zu schließen."
+    },
+    {
+     "id": "c20",
+     "typ": "koerbe",
+     "kann": 7,
+     "frage": "Welches Depot passt?",
+     "koerbe": [
+      "Altersvorsorgedepot",
+      "freies Depot"
+     ],
+     "begriffe": [
+      [
+       "staatliche Grundzulage",
+       0
+      ],
+      [
+       "jederzeit verfügbar",
+       1
+      ],
+      [
+       "Geld gebunden bis 65",
+       0
+      ],
+      [
+       "Gewinne mit Abgeltungsteuer",
+       1
+      ],
+      [
+       "nachgelagerte Besteuerung",
+       0
+      ]
+     ]
+    },
+    {
+     "id": "c21",
+     "typ": "folge",
+     "kann": 7,
+     "fall": "Amir möchte vielleicht mit 28 ein Café eröffnen und braucht dann sein Erspartes.",
+     "frage": "Welches Depot passt besser?",
+     "optionen": [
+      "freies Depot",
+      "Altersvorsorgedepot",
+      "keines von beiden"
+     ],
+     "richtig": 0,
+     "erklaerung": "Im Altersvorsorgedepot ist das Geld bis 65 gebunden, im freien Depot kommt Amir jederzeit dran."
+    },
+    {
+     "id": "c22",
+     "typ": "wahl",
+     "kann": 7,
+     "frage": "Amir zahlt 1.800 € im Jahr ins Altersvorsorgedepot. Wie viel landet insgesamt drin?",
+     "optionen": [
+      "2.340 €",
+      "1.800 €",
+      "540 €"
+     ],
+     "richtig": 0,
+     "erklaerung": "Laut Lernseite kommen 540 € Grundzulage dazu: 1.800 € + 540 € = 2.340 €."
+    },
+    {
+     "id": "c23",
+     "typ": "wisch",
+     "kann": 7,
+     "aussage": "Wer das Altersvorsorgedepot vor der Rente kündigt, muss die Zulagen zurückzahlen.",
+     "wahr": true,
+     "erklaerung": "Die Förderung gibt es nur, wenn das Geld wirklich fürs Alter genutzt wird."
+    },
+    {
+     "id": "c24",
+     "typ": "wahl",
+     "kann": 8,
+     "frage": "Gewinn 2.200 €, Sparer-Pauschbetrag 1.000 €, Abgeltungsteuer 25 %. Wie viel Steuer fällt an?",
+     "optionen": [
+      "300 €",
+      "550 €",
+      "250 €"
+     ],
+     "richtig": 0,
+     "erklaerung": "(2.200 € − 1.000 €) × 25 % = 1.200 € × 25 % = 300 €."
+    },
+    {
+     "id": "c25",
+     "typ": "folge",
+     "kann": 8,
+     "fall": "Sina hat im Jahr 800 € Gewinn mit ihrem ETF gemacht. Der Sparer-Pauschbetrag liegt bei 1.000 €.",
+     "frage": "Wie viel Abgeltungsteuer zahlt sie?",
+     "optionen": [
+      "0 €",
+      "200 €",
+      "50 €"
+     ],
+     "richtig": 0,
+     "erklaerung": "Der Gewinn liegt unter 1.000 €, also bleibt er steuerfrei."
+    },
+    {
+     "id": "c26",
+     "typ": "reihenfolge",
+     "kann": 8,
+     "frage": "Bring die Rechenschritte zur Abgeltungsteuer in die richtige Reihenfolge.",
+     "schritte": [
+      "Gewinn im Jahr ermitteln",
+      "Sparer-Pauschbetrag von 1.000 € abziehen",
+      "Rest mit 25 % multiplizieren",
+      "Steuer vom Gewinn abziehen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kuendigung",
+   "titel": "D Kündigung",
+   "beschreibung": "Ordentlich oder fristlos, welcher Grund, welcher Schutz und welche Schritte.",
+   "kannSaetze": [
+    "Ich kann zwischen den drei Kündigungsgründen betriebsbedingte Kündigung, verhaltensbedingte Kündigung und personenbedingte Kündigung unterscheiden.",
+    "Ich kann jeweils drei Gründe für eine ordentliche betriebsbedingte Kündigung, eine ordentliche verhaltensbedingte Kündigung sowie eine ordentliche personenbedingte Kündigung nennen.",
+    "Ich kann fünf Gründe für eine außerordentliche Kündigung nennen.",
+    "Ich kann den Unterschied zwischen ordentlicher und außerordentlicher Kündigung mit Hinblick auf Kündigungsfristen und Voraussetzungen erklären.",
+    "Ich kann den vorgeschriebenen Ablauf einer ordentlichen verhaltensbedingten Kündigung mit allen Schritten anhand eines Beispiels erklären.",
+    "Ich kann erklären, für welche Arbeitnehmergruppen ein besonderer Kündigungsschutz gilt.",
+    "Ich kann den Begriff Sozialauswahl im Zusammenhang mit betriebsbedingten Kündigungen erklären."
+   ],
+   "karten": [
+    {
+     "id": "d01",
+     "typ": "paare",
+     "kann": 1,
+     "frage": "Ordne die Merksätze zu.",
+     "paare": [
+      [
+       "betriebsbedingt",
+       "kann und will arbeiten, aber der Arbeitsplatz fällt weg"
+      ],
+      [
+       "verhaltensbedingt",
+       "kann arbeiten, hält sich aber nicht an Regeln"
+      ],
+      [
+       "personenbedingt",
+       "will arbeiten, kann es aber dauerhaft nicht"
+      ]
+     ]
+    },
+    {
+     "id": "d02",
+     "typ": "istdas",
+     "kann": 1,
+     "fall": "Ein Großkunde storniert einen Teil seines Auftrags. Fly Bike muss die Produktion verringern und Stellen abbauen.",
+     "frage": "Welche Kündigungsart kommt infrage?",
+     "optionen": [
+      "betriebsbedingt",
+      "verhaltensbedingt",
+      "personenbedingt"
+     ],
+     "richtig": 0,
+     "erklaerung": "Der Grund liegt im Unternehmen, nicht in der Person oder im Verhalten der Beschäftigten."
+    },
+    {
+     "id": "d03",
+     "typ": "istdas",
+     "kann": 1,
+     "fall": "Ein Auslieferungsfahrer von Fly Bike verliert für ein Jahr seinen Führerschein.",
+     "frage": "Welche Kündigungsart kommt infrage?",
+     "optionen": [
+      "personenbedingt",
+      "betriebsbedingt",
+      "verhaltensbedingt"
+     ],
+     "richtig": 0,
+     "erklaerung": "Er kann die nötige Arbeit wegen eines Umstands in seiner Person nicht mehr leisten."
+    },
+    {
+     "id": "d04",
+     "typ": "koerbe",
+     "kann": 2,
+     "frage": "Betriebsbedingt oder verhaltensbedingt?",
+     "koerbe": [
+      "betriebsbedingt",
+      "verhaltensbedingt"
+     ],
+     "begriffe": [
+      [
+       "Rationalisierung durch neue Maschinen",
+       0
+      ],
+      [
+       "wiederholtes unentschuldigtes Fehlen",
+       1
+      ],
+      [
+       "Verlagerung eines Betriebsteils",
+       0
+      ],
+      [
+       "beharrliche Arbeitsverweigerung",
+       1
+      ],
+      [
+       "Auftragsrückgang",
+       0
+      ],
+      [
+       "Verstöße gegen betriebliche Regeln",
+       1
+      ]
+     ]
+    },
+    {
+     "id": "d05",
+     "typ": "ausreisser",
+     "kann": 2,
+     "frage": "Welcher Grund ist nicht personenbedingt?",
+     "begriffe": [
+      "Betriebsschließung",
+      "langfristige Erkrankung",
+      "Freiheitsstrafe",
+      "Verlust der Fahrerlaubnis"
+     ],
+     "richtig": 0,
+     "erklaerung": "Eine Betriebsschließung ist ein betriebsbedingter Grund."
+    },
+    {
+     "id": "d06",
+     "typ": "wahl",
+     "kann": 2,
+     "frage": "Welcher Grund passt zu einer personenbedingten Kündigung?",
+     "optionen": [
+      "langfristige Erkrankung",
+      "Umstrukturierung",
+      "Diebstahl im Lager"
+     ],
+     "richtig": 0,
+     "erklaerung": "Bei der personenbedingten Kündigung liegt der Grund in Umständen, die die Person kaum beeinflussen kann."
+    },
+    {
+     "id": "d07",
+     "typ": "ausreisser",
+     "kann": 3,
+     "frage": "Was ist kein wichtiger Grund für eine fristlose Kündigung?",
+     "begriffe": [
+      "Auftragsrückgang",
+      "Diebstahl im Betrieb",
+      "Tätlichkeit gegen Kollegen",
+      "vorsätzliche Sachbeschädigung"
+     ],
+     "richtig": 0,
+     "erklaerung": "Ein Auftragsrückgang ist ein betriebsbedingter Grund für eine ordentliche Kündigung."
+    },
+    {
+     "id": "d08",
+     "typ": "istdas",
+     "kann": 3,
+     "fall": "Ein Mitarbeiter beleidigt seinen Vorgesetzten vor dem ganzen Team schwer.",
+     "frage": "Ist das ein möglicher wichtiger Grund für eine fristlose Kündigung?",
+     "optionen": [
+      "Ja",
+      "Nein"
+     ],
+     "richtig": 0,
+     "erklaerung": "Schwere Beleidigungen können die Zusammenarbeit so stören, dass eine Fortsetzung unzumutbar ist."
+    },
+    {
+     "id": "d09",
+     "typ": "blitz",
+     "kann": 3,
+     "frage": "Nenne vier wichtige Gründe für eine außerordentliche Kündigung.",
+     "antwort": "Diebstahl, schwere Beleidigung, vorsätzliche Sachbeschädigung, Tätlichkeit gegen Kollegen oder Vorgesetzte.",
+     "kontrolle": {
+      "frage": "Welcher davon ist ein wichtiger Grund?",
+      "optionen": [
+       "Diebstahl im Betrieb",
+       "Auftragsrückgang",
+       "lange Krankheit"
+      ],
+      "richtig": 0
+     }
+    },
+    {
+     "id": "d10",
+     "typ": "luecke",
+     "kann": 4,
+     "text": "Eine ordentliche Kündigung beendet das Arbeitsverhältnis unter Einhaltung einer {Kündigungsfrist}.",
+     "ablenker": [
+      "Abmahnung",
+      "Probezeit"
+     ],
+     "erklaerung": "Bei der ordentlichen Kündigung endet das Arbeitsverhältnis erst nach Ablauf der Frist."
+    },
+    {
+     "id": "d11",
+     "typ": "warum",
+     "kann": 4,
+     "frage": "Darf Fly Bike fristlos kündigen, weil die Aufträge zurückgehen?",
+     "optionen": [
+      "Nein",
+      "Ja"
+     ],
+     "richtig": 0,
+     "gruende": [
+      "Fristlos geht nur bei einem wichtigen Grund, der die Weiterarbeit unzumutbar macht.",
+      "Fristlose Kündigungen sind in Deutschland verboten.",
+      "Bei Auftragsrückgang darf nur der Arbeitnehmer kündigen."
+     ],
+     "grundRichtig": 0,
+     "erklaerung": "Ein Auftragsrückgang rechtfertigt höchstens eine ordentliche betriebsbedingte Kündigung."
+    },
+    {
+     "id": "d12",
+     "typ": "wisch",
+     "kann": 4,
+     "aussage": "Auch ein Arbeitnehmer kann ordentlich oder außerordentlich kündigen.",
+     "wahr": true,
+     "erklaerung": "Kündigen können beide Vertragsparteien, also Arbeitnehmer und Arbeitgeber."
+    },
+    {
+     "id": "d13",
+     "typ": "wisch",
+     "kann": 4,
+     "aussage": "Im Kündigungsschreiben muss immer der Kündigungsgrund stehen.",
+     "wahr": false,
+     "erklaerung": "Meist muss der Grund nicht im Schreiben stehen, der Arbeitgeber braucht aber einen Grund, wenn das Kündigungsschutzgesetz gilt."
+    },
+    {
+     "id": "d14",
+     "typ": "reihenfolge",
+     "kann": 5,
+     "frage": "Bring die Schritte einer ordentlichen Kündigung in die richtige Reihenfolge.",
+     "schritte": [
+      "Kündigungsgrund prüfen",
+      "Alternativen prüfen",
+      "besonderen Kündigungsschutz prüfen",
+      "Betriebsrat anhören",
+      "Kündigungsschreiben auf Papier unterschreiben und zustellen"
+     ]
+    },
+    {
+     "id": "d15",
+     "typ": "folge",
+     "kann": 5,
+     "fall": "Ilay kommt immer wieder zu spät. Er wurde darauf noch nie angesprochen.",
+     "frage": "Was sollte Fly Bike vor einer Kündigung tun?",
+     "optionen": [
+      "Ilay abmahnen",
+      "sofort fristlos kündigen",
+      "eine Sozialauswahl machen"
+     ],
+     "richtig": 0,
+     "erklaerung": "Vor einer verhaltensbedingten Kündigung kommt meist eine Abmahnung mit Hinweis- und Warnfunktion."
+    },
+    {
+     "id": "d16",
+     "typ": "paare",
+     "kann": 5,
+     "frage": "Ordne die Funktionen der Abmahnung zu.",
+     "paare": [
+      [
+       "Hinweisfunktion",
+       "macht auf das Fehlverhalten aufmerksam"
+      ],
+      [
+       "Warnfunktion",
+       "droht bei Wiederholung die Kündigung an"
+      ]
+     ]
+    },
+    {
+     "id": "d17",
+     "typ": "wisch",
+     "kann": 5,
+     "aussage": "Eine Kündigung per WhatsApp oder E-Mail ist wirksam.",
+     "wahr": false,
+     "erklaerung": "Eine Kündigung muss auf Papier mit eigenhändiger Unterschrift erfolgen."
+    },
+    {
+     "id": "d18",
+     "typ": "koerbe",
+     "kann": 6,
+     "frage": "Besonderer Kündigungsschutz oder nicht?",
+     "koerbe": [
+      "besonderer Schutz",
+      "kein besonderer Schutz"
+     ],
+     "begriffe": [
+      [
+       "Frau Meier, schwanger im 5. Monat",
+       0
+      ],
+      [
+       "Frau Özal, Mitglied im Betriebsrat",
+       0
+      ],
+      [
+       "Herr Czech, Elternzeit beantragt",
+       0
+      ],
+      [
+       "Herr Klein, schwerbehindert, erst 5 Monate im Betrieb",
+       1
+      ],
+      [
+       "Lukas, Azubi nach der Probezeit",
+       0
+      ]
+     ]
+    },
+    {
+     "id": "d19",
+     "typ": "ausreisser",
+     "kann": 6,
+     "frage": "Wer hat keinen besonderen Kündigungsschutz?",
+     "begriffe": [
+      "Mitarbeiter mit befristetem Vertrag",
+      "Schwangere",
+      "Betriebsratsmitglied",
+      "schwerbehinderter Mensch"
+     ],
+     "richtig": 0,
+     "erklaerung": "Eine Befristung allein gibt keinen besonderen Kündigungsschutz."
+    },
+    {
+     "id": "d20",
+     "typ": "istdas",
+     "kann": 6,
+     "fall": "Herr Klein ist schwerbehindert und arbeitet seit fünf Monaten bei Fly Bike.",
+     "frage": "Hat er schon den besonderen Kündigungsschutz?",
+     "optionen": [
+      "Nein, erst nach sechs Monaten im Betrieb",
+      "Ja, ab dem ersten Tag",
+      "Nein, Schwerbehinderte sind nie besonders geschützt"
+     ],
+     "richtig": 0,
+     "erklaerung": "Der besondere Schutz für Schwerbehinderte greift erst nach sechs Monaten Betriebszugehörigkeit."
+    },
+    {
+     "id": "d21",
+     "typ": "ausreisser",
+     "kann": 7,
+     "frage": "Was ist kein Kriterium der Sozialauswahl?",
+     "begriffe": [
+      "Leistung im letzten Jahr",
+      "Alter",
+      "Betriebszugehörigkeit",
+      "Unterhaltspflichten"
+     ],
+     "richtig": 0,
+     "erklaerung": "Die Sozialauswahl schaut auf Alter, Betriebszugehörigkeit, Unterhaltspflichten und Schwerbehinderung."
+    },
+    {
+     "id": "d22",
+     "typ": "folge",
+     "kann": 7,
+     "fall": "Frau Müller: 5 Jahre im Betrieb, 2 Kinder. Herr Schmidt: 15 Jahre, schwerbehindert. Frau Becker: 10 Jahre, 1 Kind.",
+     "frage": "Wer ist nach der Sozialauswahl am meisten schutzwürdig?",
+     "optionen": [
+      "Herr Schmidt",
+      "Frau Müller",
+      "Frau Becker"
+     ],
+     "richtig": 0,
+     "erklaerung": "Schwerbehinderung, Alter und lange Betriebszugehörigkeit machen Herrn Schmidt am schutzwürdigsten."
+    },
+    {
+     "id": "d23",
+     "typ": "wahl",
+     "kann": 7,
+     "frage": "Bei welcher Kündigungsart ist eine Sozialauswahl nötig?",
+     "optionen": [
+      "betriebsbedingt",
+      "verhaltensbedingt",
+      "fristlos"
+     ],
+     "richtig": 0,
+     "erklaerung": "Nur wenn Arbeitsplätze wegfallen, muss geprüft werden, wen die Kündigung sozial am wenigsten hart trifft."
+    }
+   ]
+  },
+  {
+   "id": "betriebsrat",
+   "titel": "E Betriebliche Mitbestimmung",
+   "beschreibung": "Was der Betriebsrat ist, wie er gewählt wird und was er bei Kündigungen tut.",
+   "kannSaetze": [
+    "Ich kann die Aufgabe des Betriebsrats in einem Unternehmen beschreiben.",
+    "Ich kann die Voraussetzungen für die Wahl eines Betriebsrats nennen. (Wahlberechtigte, Mindestalter)",
+    "Ich kann die wichtigsten Aufgaben des Betriebsrats bei Kündigungen aufzählen."
+   ],
+   "karten": [
+    {
+     "id": "e01",
+     "typ": "wahl",
+     "kann": 1,
+     "frage": "Wessen Interessen vertritt der Betriebsrat?",
+     "optionen": [
+      "der Arbeitnehmer",
+      "des Arbeitgebers",
+      "der Kunden"
+     ],
+     "richtig": 0,
+     "erklaerung": "Der Betriebsrat ist die Interessenvertretung der Beschäftigten."
+    },
+    {
+     "id": "e02",
+     "typ": "wisch",
+     "kann": 1,
+     "aussage": "Betriebsratsmitglieder hören auf, im Unternehmen zu arbeiten.",
+     "wahr": false,
+     "erklaerung": "Sie arbeiten weiter und übernehmen die Vertretung zusätzlich."
+    },
+    {
+     "id": "e03",
+     "typ": "luecke",
+     "kann": 1,
+     "text": "Der Betriebsrat achtet darauf, dass Gesetze, Tarifverträge und {Betriebsvereinbarungen} eingehalten werden.",
+     "ablenker": [
+      "Kaufverträge",
+      "Stellenanzeigen"
+     ],
+     "erklaerung": "Er kontrolliert, ob die Regeln zum Schutz der Beschäftigten eingehalten werden."
+    },
+    {
+     "id": "e04",
+     "typ": "wahl",
+     "kann": 2,
+     "frage": "Ab wie vielen wahlberechtigten Arbeitnehmern kann ein Betriebsrat gewählt werden?",
+     "optionen": [
+      "ab 5",
+      "ab 20",
+      "ab 50"
+     ],
+     "richtig": 0,
+     "erklaerung": "In Betrieben mit mindestens fünf wahlberechtigten Arbeitnehmern kann ein Betriebsrat gewählt werden."
+    },
+    {
+     "id": "e05",
+     "typ": "istdas",
+     "kann": 2,
+     "fall": "Lena ist 16 und macht ihre Ausbildung bei Fly Bike. Bald ist Betriebsratswahl.",
+     "frage": "Darf Lena mitwählen?",
+     "optionen": [
+      "Ja, ab 16 ist man wahlberechtigt",
+      "Nein, erst ab 18",
+      "Nein, Azubis dürfen nie wählen"
+     ],
+     "richtig": 0,
+     "erklaerung": "Wahlberechtigt sind alle Arbeitnehmer ab 16 Jahren, auch Auszubildende."
+    },
+    {
+     "id": "e06",
+     "typ": "blitz",
+     "kann": 2,
+     "frage": "Wie lange dauert die Amtszeit eines Betriebsrats?",
+     "antwort": "Vier Jahre.",
+     "kontrolle": {
+      "optionen": [
+       "vier Jahre",
+       "ein Jahr",
+       "zehn Jahre"
+      ],
+      "richtig": 0
+     }
+    },
+    {
+     "id": "e07",
+     "typ": "folge",
+     "kann": 3,
+     "fall": "Fly Bike kündigt einem Mitarbeiter, ohne vorher den Betriebsrat anzuhören.",
+     "frage": "Was folgt daraus?",
+     "optionen": [
+      "Die Kündigung kann unwirksam sein",
+      "Der Betriebsrat wird aufgelöst",
+      "Nichts, die Anhörung ist freiwillig"
+     ],
+     "richtig": 0,
+     "erklaerung": "Vor jeder Kündigung muss der Betriebsrat angehört werden, sonst kann sie unwirksam sein."
+    },
+    {
+     "id": "e08",
+     "typ": "wisch",
+     "kann": 3,
+     "aussage": "Der Betriebsrat kann eine Kündigung allein verhindern.",
+     "wahr": false,
+     "erklaerung": "Er kann Bedenken äußern und Alternativen nennen, die Entscheidung trifft aber der Arbeitgeber."
+    },
+    {
+     "id": "e09",
+     "typ": "ausreisser",
+     "kann": 3,
+     "frage": "Was gehört nicht zu den Aufgaben des Betriebsrats bei Kündigungen?",
+     "begriffe": [
+      "Kündigungsschreiben unterschreiben",
+      "Kündigungsgründe prüfen",
+      "Bedenken äußern",
+      "Alternativen vorschlagen"
+     ],
+     "richtig": 0,
+     "erklaerung": "Die Kündigung spricht der Arbeitgeber aus, der Betriebsrat prüft und vertritt die Beschäftigten."
+    }
+   ]
+  },
+  {
+   "id": "weiterbildung",
+   "titel": "F Weiterbildung",
+   "beschreibung": "Wie es nach der Ausbildung weitergehen kann.",
+   "kannSaetze": [
+    "Ich kann drei Arten der Weiterbildung im kaufmännischen Bereich beschreiben und jeweils ein Beispiel dazu nennen.",
+    "Ich kann die Vor- und Nachteile einer Vollzeit-Fortbildung und einer berufsbegleitenden Teilzeit-Fortbildung einander gegenüberstellen und auf eine konkrete berufliche Situation bezogen abwägen."
+   ],
+   "karten": [
+    {
+     "id": "f01",
+     "typ": "paare",
+     "kann": 1,
+     "frage": "Ordne die Beispiele der Art der Weiterbildung zu.",
+     "paare": [
+      [
+       "Handelsfachwirt:in (IHK)",
+       "Aufstiegsfortbildung"
+      ],
+      [
+       "SAP-Anwender-Zertifikat",
+       "Zertifikatskurs"
+      ],
+      [
+       "Bachelor Wirtschaftsinformatik am Abend",
+       "berufsbegleitendes Studium"
+      ]
+     ]
+    },
+    {
+     "id": "f02",
+     "typ": "istdas",
+     "kann": 1,
+     "fall": "Salim besucht einen Kurs „KI im Büro“ über drei Tage und bekommt danach eine Bescheinigung der IHK.",
+     "frage": "Welche Art der Weiterbildung ist das?",
+     "optionen": [
+      "Zertifikatskurs",
+      "Aufstiegsfortbildung",
+      "berufsbegleitendes Studium"
+     ],
+     "richtig": 0,
+     "erklaerung": "Zertifikatskurse sind kurz und enden mit einer Bescheinigung statt einem großen Abschluss."
+    },
+    {
+     "id": "f03",
+     "typ": "wahl",
+     "kann": 1,
+     "frage": "Salim will Teams leiten und mehr verdienen. Welche Weiterbildung passt dazu am besten?",
+     "optionen": [
+      "Aufstiegsfortbildung",
+      "Zertifikatskurs Telefonieren",
+      "gar keine"
+     ],
+     "richtig": 0,
+     "erklaerung": "Aufstiegsfortbildungen wie Fachwirt:in bereiten auf Führungsaufgaben vor."
+    },
+    {
+     "id": "f04",
+     "typ": "koerbe",
+     "kann": 2,
+     "frage": "Vollzeit oder Teilzeit?",
+     "koerbe": [
+      "Vollzeit-Fortbildung",
+      "Teilzeit-Fortbildung"
+     ],
+     "begriffe": [
+      [
+       "schneller Abschluss",
+       0
+      ],
+      [
+       "Gehalt läuft weiter",
+       1
+      ],
+      [
+       "kein laufendes Gehalt",
+       0
+      ],
+      [
+       "Doppelbelastung abends und am Wochenende",
+       1
+      ],
+      [
+       "voller Fokus aufs Lernen",
+       0
+      ]
+     ]
+    },
+    {
+     "id": "f05",
+     "typ": "folge",
+     "kann": 2,
+     "fall": "Salim hat gerade eine eigene Wohnung gemietet und kann auf sein Gehalt nicht verzichten.",
+     "frage": "Welche Form passt besser zu ihm?",
+     "optionen": [
+      "Teilzeit-Fortbildung neben dem Job",
+      "Vollzeit-Fortbildung ohne Job",
+      "keine Weiterbildung möglich"
+     ],
+     "richtig": 0,
+     "erklaerung": "In Teilzeit behält er Gehalt und Arbeitsplatz, braucht aber länger."
+    },
+    {
+     "id": "f06",
+     "typ": "warum",
+     "kann": 2,
+     "frage": "Ist eine Vollzeit-Fortbildung für jemanden mit Erspartem und wenig Zeitdruck sinnvoll?",
+     "optionen": [
+      "Ja",
+      "Nein"
+     ],
+     "richtig": 0,
+     "gruende": [
+      "Sie ist schneller fertig, und das fehlende Gehalt lässt sich mit Erspartem überbrücken.",
+      "Vollzeit-Fortbildungen sind immer kostenlos.",
+      "In Vollzeit gibt es kein Abschlusszeugnis."
+     ],
+     "grundRichtig": 0,
+     "erklaerung": "Der Nachteil der Vollzeit-Fortbildung ist das fehlende Gehalt, Erspartes gleicht das aus."
+    }
+   ]
+  }
+ ],
+ "begriffe": [
+  {
+   "b": "Arbeitsvertrag",
+   "t": "Vertrag zwischen Arbeitgeber und Arbeitnehmer über die Arbeit gegen Bezahlung (§ 611a BGB). Er kann auch mündlich geschlossen werden."
+  },
+  {
+   "b": "Nachweisgesetz",
+   "t": "Verpflichtet den Arbeitgeber, die wesentlichen Vertragsbedingungen schriftlich festzuhalten und auszuhändigen (§ 2 NachwG).",
+   "auch": [
+    "NachwG"
+   ]
+  },
+  {
+   "b": "Befristung",
+   "t": "Vereinbarung, dass ein Arbeitsvertrag zu einem bestimmten Zeitpunkt endet. Sie braucht die Schriftform (§ 14 Abs. 4 TzBfG).",
+   "auch": [
+    "befristet",
+    "befristeter Arbeitsvertrag"
+   ]
+  },
+  {
+   "b": "Schriftform",
+   "t": "Ein Dokument auf Papier mit eigenhändiger Unterschrift. E-Mail oder WhatsApp reichen dafür nicht."
+  },
+  {
+   "b": "Probezeit",
+   "t": "Erste Phase eines Arbeits- oder Ausbildungsverhältnisses zum Kennenlernen. In der Ausbildung dauert sie 1 bis 4 Monate (§ 20 BBiG)."
+  },
+  {
+   "b": "Tarifvertrag",
+   "t": "Vertrag zwischen Gewerkschaft und Arbeitgeberseite, der zum Beispiel Löhne und Urlaub für eine ganze Branche regelt."
+  },
+  {
+   "b": "Weisung",
+   "t": "Anordnung des Arbeitgebers, wie, wann und wo eine Arbeit erledigt werden soll.",
+   "auch": [
+    "Weisungen"
+   ]
+  },
+  {
+   "b": "Geschäftsgeheimnis",
+   "t": "Interne Information eines Unternehmens, die nicht nach außen dringen darf, zum Beispiel neue Produkte.",
+   "auch": [
+    "Betriebs- und Geschäftsgeheimnisse",
+    "Geschäftsgeheimnisse"
+   ]
+  },
+  {
+   "b": "Entgeltabrechnung",
+   "t": "Monatliche Übersicht, wie aus dem Brutto der Überweisungsbetrag wird.",
+   "auch": [
+    "Gehaltsabrechnung"
+   ]
+  },
+  {
+   "b": "Bruttoentgelt",
+   "t": "Das Entgelt vor allen Abzügen.",
+   "auch": [
+    "Brutto"
+   ]
+  },
+  {
+   "b": "Nettoentgelt",
+   "t": "Das Entgelt nach Abzug von Steuern und Sozialversicherungsbeiträgen.",
+   "auch": [
+    "Netto"
+   ]
+  },
+  {
+   "b": "Überweisungsbetrag",
+   "t": "Der Betrag, der am Ende auf dem Konto ankommt: Netto minus private Abzüge."
+  },
+  {
+   "b": "Lohn",
+   "t": "Entgelt, das nach Zeit oder Leistung berechnet wird und deshalb schwanken kann."
+  },
+  {
+   "b": "Gehalt",
+   "t": "Fester Betrag pro Monat, unabhängig von der Zahl der Arbeitstage."
+  },
+  {
+   "b": "Sonderzahlung",
+   "t": "Zusätzliches Entgelt wie Bonus oder Weihnachtsgeld. Es erhöht das Brutto.",
+   "auch": [
+    "Sonderzahlungen",
+    "Bonus"
+   ]
+  },
+  {
+   "b": "Vermögenswirksame Leistungen",
+   "t": "Zuschuss des Arbeitgebers zum Sparen des Arbeitnehmers. Er erhöht das Brutto, gespart wird nach dem Netto.",
+   "auch": [
+    "vermögenswirksames Sparen"
+   ]
+  },
+  {
+   "b": "Lohnsteuer",
+   "t": "Steuer auf das Einkommen von Arbeitnehmern. Der Arbeitgeber zieht sie ab und führt sie ans Finanzamt ab."
+  },
+  {
+   "b": "Solidaritätszuschlag",
+   "t": "Zuschlag zur Lohnsteuer. Heute zahlen ihn nur noch Menschen mit höherem Einkommen.",
+   "auch": [
+    "Soli"
+   ]
+  },
+  {
+   "b": "Kirchensteuer",
+   "t": "Steuer für Mitglieder einer Kirche, die Kirchensteuer erhebt. In NRW 9 % der Lohnsteuer, mit Kinderfreibeträgen weniger."
+  },
+  {
+   "b": "Steuerklasse",
+   "t": "Einordnung nach Lebenssituation (I bis VI). Sie bestimmt, wie viel Lohnsteuer abgezogen wird.",
+   "auch": [
+    "Steuerklassen"
+   ]
+  },
+  {
+   "b": "Kinderfreibetrag",
+   "t": "Betrag, der wegen eines Kindes steuerfrei bleibt. Er steht meist beiden Eltern je zur Hälfte zu, deshalb 0,5.",
+   "auch": [
+    "Kinderfreibeträge"
+   ]
+  },
+  {
+   "b": "Lohnsteuertabelle",
+   "t": "Tabelle, in der man Lohnsteuer, Soli und Kirchensteuer nach Brutto, Steuerklasse und Kinderfreibeträgen abliest.",
+   "auch": [
+    "Monatstabelle"
+   ]
+  },
+  {
+   "b": "Sozialversicherung",
+   "t": "Gesetzliche Pflichtversicherung gegen große Lebensrisiken mit fünf Zweigen.",
+   "auch": [
+    "Sozialversicherungsbeiträge",
+    "Sozialversicherungsbeitrag"
+   ]
+  },
+  {
+   "b": "Beitragsbemessungsgrenze",
+   "t": "Höchstbetrag, bis zu dem das Entgelt für Sozialversicherungsbeiträge berücksichtigt wird."
+  },
+  {
+   "b": "Arbeitnehmeranteil",
+   "t": "Der Teil eines Sozialversicherungsbeitrags, den der Arbeitnehmer selbst zahlt."
+  },
+  {
+   "b": "Krankenversicherung",
+   "t": "Zahlt Arztbesuche, Medikamente und Krankenhaus. Träger sind die Krankenkassen."
+  },
+  {
+   "b": "Pflegeversicherung",
+   "t": "Hilft bei Pflegebedürftigkeit. Träger sind die Pflegekassen bei den Krankenkassen."
+  },
+  {
+   "b": "Rentenversicherung",
+   "t": "Sichert das Einkommen im Alter und bei Erwerbsminderung. Träger ist die Deutsche Rentenversicherung."
+  },
+  {
+   "b": "Arbeitslosenversicherung",
+   "t": "Zahlt Arbeitslosengeld und hilft bei der Jobsuche. Träger ist die Bundesagentur für Arbeit."
+  },
+  {
+   "b": "Unfallversicherung",
+   "t": "Schützt bei Arbeits- und Wegeunfällen. Träger sind die Berufsgenossenschaften, den Beitrag zahlt nur der Arbeitgeber.",
+   "auch": [
+    "Berufsgenossenschaft"
+   ]
+  },
+  {
+   "b": "Solidarprinzip",
+   "t": "Viele zahlen ein, damit die unterstützt werden, die gerade Hilfe brauchen.",
+   "auch": [
+    "Solidaritätsprinzip"
+   ]
+  },
+  {
+   "b": "Generationenvertrag",
+   "t": "Die heute Beschäftigten finanzieren mit ihren Beiträgen die heutigen Renten (Umlageverfahren).",
+   "auch": [
+    "Umlageverfahren"
+   ]
+  },
+  {
+   "b": "Demografischer Wandel",
+   "t": "Veränderung der Bevölkerung: wenige Geburten und steigende Lebenserwartung, dadurch mehr Ältere im Verhältnis zu Jüngeren."
+  },
+  {
+   "b": "Kostentreiber",
+   "t": "Entwicklung, die die Ausgaben steigen lässt, zum Beispiel medizinischer Fortschritt oder mehr Pflegebedarf."
+  },
+  {
+   "b": "Renteneintrittsalter",
+   "t": "Alter, ab dem man regulär gesetzliche Rente bekommt."
+  },
+  {
+   "b": "Steuerzuschuss",
+   "t": "Geld aus dem Staatshaushalt, mit dem die Sozialversicherung zusätzlich finanziert wird."
+  },
+  {
+   "b": "Altersvorsorgedepot",
+   "t": "Staatlich gefördertes Depot fürs Alter (Schicht 2) mit Zulagen. Das Geld ist bis zur Rente gebunden."
+  },
+  {
+   "b": "Freies Wertpapierdepot",
+   "t": "Depot ohne staatliche Förderung (Schicht 3). Man kommt jederzeit an sein Geld.",
+   "auch": [
+    "freies Depot"
+   ]
+  },
+  {
+   "b": "ETF",
+   "t": "Börsengehandelter Indexfonds, der viele Aktien auf einmal enthält.",
+   "auch": [
+    "ETFs"
+   ]
+  },
+  {
+   "b": "Grundzulage",
+   "t": "Staatlicher Zuschuss zum Altersvorsorgedepot."
+  },
+  {
+   "b": "Liquidität",
+   "t": "Wie schnell man an sein Geld kommt.",
+   "auch": [
+    "Verfügbarkeit"
+   ]
+  },
+  {
+   "b": "Nachgelagerte Besteuerung",
+   "t": "In der Sparphase keine Steuern, dafür wird die Auszahlung im Alter versteuert."
+  },
+  {
+   "b": "Abgeltungsteuer",
+   "t": "Steuer von 25 % auf Kapitalerträge über dem Sparer-Pauschbetrag (§ 32d EStG).",
+   "auch": [
+    "Abgeltungssteuer"
+   ]
+  },
+  {
+   "b": "Sparer-Pauschbetrag",
+   "t": "Kapitalerträge bis 1.000 € im Jahr bleiben steuerfrei (§ 20 Abs. 9 EStG). Oft auch Sparerfreibetrag genannt.",
+   "auch": [
+    "Sparer-Freibetrag",
+    "Sparerfreibetrag"
+   ]
+  },
+  {
+   "b": "Kündigung",
+   "t": "Einseitige Beendigung des Arbeitsverhältnisses durch Arbeitgeber oder Arbeitnehmer. Sie braucht die Schriftform (§ 623 BGB)."
+  },
+  {
+   "b": "Ordentliche Kündigung",
+   "t": "Kündigung unter Einhaltung einer Kündigungsfrist.",
+   "auch": [
+    "ordentlich"
+   ]
+  },
+  {
+   "b": "Außerordentliche Kündigung",
+   "t": "Fristlose Kündigung, die nur mit einem wichtigen Grund möglich ist (§ 626 BGB).",
+   "auch": [
+    "fristlose Kündigung",
+    "fristlos",
+    "außerordentlich"
+   ]
+  },
+  {
+   "b": "Kündigungsfrist",
+   "t": "Zeit zwischen Zugang der Kündigung und Ende des Arbeitsverhältnisses."
+  },
+  {
+   "b": "Wichtiger Grund",
+   "t": "Schwerer Verstoß, der die Weiterarbeit unzumutbar macht, zum Beispiel Diebstahl oder Tätlichkeit."
+  },
+  {
+   "b": "Betriebsbedingte Kündigung",
+   "t": "Kündigung, weil der Arbeitsplatz im Unternehmen wegfällt.",
+   "auch": [
+    "betriebsbedingt"
+   ]
+  },
+  {
+   "b": "Personenbedingte Kündigung",
+   "t": "Kündigung, weil die Person die Arbeit dauerhaft nicht mehr leisten kann.",
+   "auch": [
+    "personenbedingt"
+   ]
+  },
+  {
+   "b": "Verhaltensbedingte Kündigung",
+   "t": "Kündigung wegen eines Fehlverhaltens, meist nach einer Abmahnung.",
+   "auch": [
+    "verhaltensbedingt"
+   ]
+  },
+  {
+   "b": "Abmahnung",
+   "t": "Schriftliche Rüge eines Fehlverhaltens mit Hinweis- und Warnfunktion."
+  },
+  {
+   "b": "Kündigungsschutzgesetz",
+   "t": "Schützt Arbeitnehmer vor sozial ungerechtfertigten Kündigungen. Es gilt in Betrieben mit mehr als 10 Beschäftigten nach 6 Monaten Betriebszugehörigkeit.",
+   "auch": [
+    "KSchG"
+   ]
+  },
+  {
+   "b": "Besonderer Kündigungsschutz",
+   "t": "Zusätzlicher Schutz für bestimmte Gruppen, zum Beispiel Schwangere, Beschäftigte in Elternzeit, Schwerbehinderte, Betriebsratsmitglieder und Azubis nach der Probezeit."
+  },
+  {
+   "b": "Sozialauswahl",
+   "t": "Bei betriebsbedingter Kündigung wird ausgewählt, wen sie am wenigsten hart trifft: nach Alter, Betriebszugehörigkeit, Unterhaltspflichten und Schwerbehinderung (§ 1 Abs. 3 KSchG)."
+  },
+  {
+   "b": "Unterhaltspflicht",
+   "t": "Pflicht, für den Lebensunterhalt anderer zu sorgen, zum Beispiel für Kinder.",
+   "auch": [
+    "Unterhaltspflichten"
+   ]
+  },
+  {
+   "b": "Betriebszugehörigkeit",
+   "t": "Wie lange jemand schon im Betrieb arbeitet."
+  },
+  {
+   "b": "Betriebsrat",
+   "t": "Gewählte Interessenvertretung der Arbeitnehmer im Betrieb (Betriebsverfassungsgesetz)."
+  },
+  {
+   "b": "Anhörung",
+   "t": "Der Arbeitgeber muss den Betriebsrat vor jeder Kündigung informieren und ihm Gelegenheit zur Stellungnahme geben (§ 102 BetrVG).",
+   "auch": [
+    "anhören",
+    "angehört"
+   ]
+  },
+  {
+   "b": "Betriebsvereinbarung",
+   "t": "Vereinbarung zwischen Arbeitgeber und Betriebsrat, die für den ganzen Betrieb gilt.",
+   "auch": [
+    "Betriebsvereinbarungen"
+   ]
+  },
+  {
+   "b": "Aufstiegsfortbildung",
+   "t": "Weiterbildung nach der Ausbildung, die auf Führungsaufgaben vorbereitet, zum Beispiel Fachwirt:in oder Bilanzbuchhalter:in."
+  },
+  {
+   "b": "Zertifikatskurs",
+   "t": "Kurzer Kurs von Tagen oder Wochen, der mit einer Bescheinigung endet."
+  },
+  {
+   "b": "Berufsbegleitendes Studium",
+   "t": "Studium am Abend, am Wochenende oder als Fernstudium neben dem Job."
+  }
+ ]
+}
