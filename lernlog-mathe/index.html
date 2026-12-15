@@ -95,15 +95,15 @@ const CFG = {
   frei: [["2026-12-23","2027-01-06"], ["2027-02-08","2027-02-08"]], // Ferien, Rosenmontag
   bloecke: [
     {id:"A", name:"AS 2 Stochastik", von:"2027-01-07", bis:"2027-01-31", stationen:[
-      {id:"A1", name:"Grundbegriffe und Laplace", mat:"LS 2.1"},
-      {id:"A2", name:"Baumdiagramm und Pfadregeln", mat:"LS 2.2 und 2.3"},
-      {id:"A3", name:"Vierfeldertafel", mat:"LS 2.4 und 2.5"},
-      {id:"A4", name:"Zufallsvariable und Erwartungswert", mat:"LS 2.6 und 2.7"},
-      {id:"A5", name:"Varianz und Standardabweichung", mat:"LS 2.8 und Training"},
-      {id:"A6", name:"Bernoulli-Kette und Bernoulli-Formel", mat:"LS 2.9 und 2.10"},
-      {id:"A7", name:"Höchstens, mindestens und die Tabelle", mat:"LS 2.11a bis 2.11c"},
-      {id:"A8", name:"Kennzahlen und Intervalle", mat:"LS 2.12"},
-      {id:"A9", name:"Generalprobe", mat:"LS 2.13"}
+      {id:"A1", name:"Grundbegriffe und Laplace", mat:"Wiederholung A1, zum Nachschlagen LS 2.1"},
+      {id:"A2", name:"Baumdiagramm und Pfadregeln", mat:"Wiederholung A2, zum Nachschlagen LS 2.2 und 2.3"},
+      {id:"A3", name:"Vierfeldertafel", mat:"Wiederholung A3, zum Nachschlagen LS 2.4 und 2.5"},
+      {id:"A4", name:"Zufallsvariable und Erwartungswert", mat:"Wiederholung A4, zum Nachschlagen LS 2.6 und 2.7"},
+      {id:"A5", name:"Varianz und Standardabweichung", mat:"Wiederholung A5, zum Nachschlagen LS 2.8 und Training"},
+      {id:"A6", name:"Bernoulli-Kette und Bernoulli-Formel", mat:"Wiederholung A6, zum Nachschlagen LS 2.9 und 2.10"},
+      {id:"A7", name:"Höchstens, mindestens und die Tabelle", mat:"Wiederholung A7, zum Nachschlagen LS 2.11a bis 2.11c"},
+      {id:"A8", name:"Kennzahlen und Intervalle", mat:"Wiederholung A8, zum Nachschlagen LS 2.12"},
+      {id:"A9", name:"Generalprobe", mat:"Generalprobe AS 2", alle:true}
     ]},
     {id:"B", name:"AS 3 Analysis", von:"2027-02-01", bis:"2027-02-28", stationen:[
       {id:"B0", name:"Werkzeugkasten Terme", mat:"Übung 3.0"},
@@ -114,7 +114,7 @@ const CFG = {
       {id:"B5", name:"Ableitung und Grenzkosten", mat:"LS 3.5"},
       {id:"B6", name:"Gewinnmaximum und Cournot'scher Punkt", mat:"LS 3.6 und Übung 3.6b"},
       {id:"B7", name:"Betriebsminimum und Preisuntergrenze", mat:"LS 3.7"},
-      {id:"B8", name:"Klausurtraining", mat:"Übung 3.8"}
+      {id:"B8", name:"Klausurtraining", mat:"Übung 3.8", alle:true}
     ]}
   ],
   startcheck: true, // Stationen dürfen als "sitzt laut Startcheck" markiert werden
@@ -415,7 +415,7 @@ function stationenSeite(){
     <div class="balken"><i style="width:${Math.round(100*fertig/b.stationen.length)}%"></i></div>
     ${b.stationen.map((s,i)=>{const z=st[s.id]||"";const zahl=komplett().filter(p=>p.ein.station===s.id).length;
       return `<div class="station"><div class="punkt ${z}">${z==="fertig"||z==="sitzt"?"✓":esc(s.id)}</div><div class="txt"><b>${esc(s.name)}</b><br><span class="leise">${esc(s.mat)} · ${{fertig:"abgeschlossen",sitzt:"sitzt laut Startcheck",arbeit:"in Arbeit","":"noch nicht begonnen"}[z]}${zahl?" · "+zahl+(zahl===1?" Einheit":" Einheiten"):""}</span>
-      ${CFG.startcheck&&!z?`<br><button class="link" data-sitzt="${s.id}">Sitzt laut Startcheck</button>`:""}${z==="sitzt"?`<br><button class="link" data-offen="${s.id}">Doch bearbeiten</button>`:""}</div></div>`;}).join("")}</div>`;
+      ${CFG.startcheck&&!z&&!s.alle?`<br><button class="link" data-sitzt="${s.id}">Sitzt laut Startcheck</button>`:""}${z==="sitzt"?`<br><button class="link" data-offen="${s.id}">Doch bearbeiten</button>`:""}</div></div>`;}).join("")}</div>`;
   }).join("")+`<p class="leise" style="color:#cfe0ee;padding:0 6px">Eine Station gilt als abgeschlossen, wenn du sie beim Check-out abhakst. „Sitzt laut Startcheck“ nutzt du nur, wenn der Startcheck gezeigt hat, dass du das Thema schon sicher kannst. Im Gespräch kann danach gefragt werden.</p>`;
 }
 function erfolgeSeite(){
