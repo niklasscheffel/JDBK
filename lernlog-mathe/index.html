@@ -215,10 +215,11 @@ function kursAnwenden(){
   CFG.bloecke[0].bis=tagVon(vor);CFG.bloecke[1].von=w;CFG.bloecke[1].bis=tagVon(ende);
 }
 function zeitenFormular(vorgabe,gesperrt){
-  const tage=[1,2,3,4,5];
+  const TN=["","Montag","Dienstag","Mittwoch","Donnerstag","Freitag"];
+  if(gesperrt)return `<p style="margin:6px 0">${vorgabe.map(u=>`<b>${TN[u.tag]}</b> ${u.von.replace(/^0/,"")} bis ${(u.bis||plus90(u.von)).replace(/^0/,"")} Uhr`).join("<br>")}</p>`;
   return [0,1].map(i=>{const u=vorgabe[i]||{tag:1,von:"07:45"};
-    return `<div class="reihe" style="align-items:center;margin:6px 0"><select id="zt${i}" ${gesperrt?"disabled":""} style="flex:1.5 1 0;min-width:0">${tage.map(t=>`<option value="${t}" ${t===u.tag?"selected":""}>${["","Montag","Dienstag","Mittwoch","Donnerstag","Freitag"][t]}</option>`).join("")}</select>
-    <input type="time" id="zv${i}" value="${u.von}" ${gesperrt?"disabled":""} style="flex:1.2 1 0;min-width:0"><span class="leise" id="zb${i}" style="flex:0 0 auto">bis ${plus90(u.von)}</span></div>`;}).join("");
+    return `<div style="margin:8px 0 12px"><select id="zt${i}" aria-label="Wochentag ${i+1}">${[1,2,3,4,5].map(t=>`<option value="${t}" ${t===u.tag?"selected":""}>${TN[t]}</option>`).join("")}</select>
+    <div style="display:flex;gap:10px;align-items:center;margin-top:6px;flex-wrap:wrap"><input type="time" id="zv${i}" value="${u.von}" aria-label="Beginn ${i+1}" style="width:auto;min-width:8em;flex:0 0 auto"><span class="leise" id="zb${i}">bis ${plus90(u.von)}</span></div></div>`;}).join("");
 }
 function zeitenLesen(){
   const z=[0,1].map(i=>{const von=$("#zv"+i).value;return {tag:+$("#zt"+i).value,von:von,bis:von?plus90(von):""};});
