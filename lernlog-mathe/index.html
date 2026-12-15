@@ -164,11 +164,11 @@ const minuten=s=>{const[h,m]=s.split(":").map(Number);return h*60+m;};
 const SALZ="JDBK-Lernlog-v1";
 
 function istFrei(tag){return CFG.frei.some(([a,b])=>tag>=a&&tag<=b);}
-function istUnterrichtstag(tag){const wd=zuDatum(tag).getDay();return CFG.unterricht.some(u=>u.tag===wd)&&!istFrei(tag);}
+function istUnterrichtstag(tag){const wd=zuDatum(tag).getDay();return zeitenAm(tag).some(u=>u.tag===wd)&&!istFrei(tag);}
 function ortVon(d){
   const wd=d.getDay(),min=d.getHours()*60+d.getMinutes();
   if(istFrei(tagVon(d)))return "anderswo";
-  return CFG.unterricht.some(u=>u.tag===wd&&min>=minuten(u.von)-CFG.puffer&&min<=minuten(u.bis)+CFG.puffer)?"unterricht":"anderswo";
+  return zeitenAm(tagVon(d)).some(u=>u.tag===wd&&min>=minuten(u.von)-CFG.puffer&&min<=minuten(u.bis)+CFG.puffer)?"unterricht":"anderswo";
 }
 const ORTNAME={unterricht:"Unterricht",anderswo:"Anderswo"};
 function unterrichtstage(von,bis){
@@ -186,6 +186,43 @@ let S=laden();
 function laden(){try{const x=JSON.parse(localStorage.getItem(KEY));if(x&&Array.isArray(x.e))return x;}catch(_){}return null;}
 function speichern(){localStorage.setItem(KEY,JSON.stringify(S));}
 function neu(name){S={v:1,name:name,seit:jetzt().toISOString(),e:[],termine:{},letzte:jetzt().toISOString()};speichern();}
+
+/* ===== Kurs: Unterrichtszeiten, Klausurtermin, Blockwechsel ===== */
+const WTK=["So","Mo","Di","Mi","Do","Fr","Sa"];
+const plus90=v=>{const m=minuten(v)+90;return pad(Math.floor(m/60))+":"+pad(m%60);};
+function linkParameter(){
+  const q=new URLSearchParams(location.search);const out={};
+  const z=(q.get("zeiten")||"").split(",").map(x=>x.trim()).filter(Boolean);
+  const zl=z.map(x=>{const m=/^(Mo|Di|Mi|Do|Fr)(\d{2}):?(\d{2})$/.exec(x);if(!m)return null;const von=m[2]+":"+m[3];return {tag:WTK.indexOf(m[1]),von:von,bis:plus90(von)};});
+  if(zl.length===2&&zl.every(Boolean))out.zeiten=zl;
+  const dt=/^\d{4}-\d{2}-\d{2}$/;
+  if(dt.test(q.get("klausur")||""))out.klausur=q.get("klausur");
+  if(dt.test(q.get("wechsel")||""))out.wechsel=q.get("wechsel");
+  return out;
+}
+const LINK=linkParameter();
+const zeitenEintraege=()=>S?S.e.filter(e=>e.typ==="zeiten"):[];
+function zeitenAm(tag){let z=null;for(const e of zeitenEintraege()){if(!z||e.tag<=tag)z=e;}return z?z.zeiten:CFG.unterricht;}
+const zeitenText=z=>z.map(u=>WTK[u.tag]+" "+u.von+" bis "+u.bis).join(", ");
+const CFG0={klausur:CFG.klausur,wechsel:CFG.bloecke[1].von};
+function kursAnwenden(){
+  const l=zeitenEintraege();const k=l.length?l[l.length-1]:{};
+  CFG.klausur=k.klausur||CFG0.klausur;
+  const w=k.wechsel||CFG0.wechsel;const vor=zuDatum(w);vor.setDate(vor.getDate()-1);
+  const ende=zuDatum(CFG.klausur);ende.setDate(ende.getDate()-1);
+  CFG.bloecke[0].bis=tagVon(vor);CFG.bloecke[1].von=w;CFG.bloecke[1].bis=tagVon(ende);
+}
+function zeitenFormular(vorgabe,gesperrt){
+  const tage=[1,2,3,4,5];
+  return [0,1].map(i=>{const u=vorgabe[i]||{tag:1,von:"07:45"};
+    return `<div class="reihe" style="align-items:center;margin:6px 0"><select id="zt${i}" ${gesperrt?"disabled":""} style="flex:1.5 1 0;min-width:0">${tage.map(t=>`<option value="${t}" ${t===u.tag?"selected":""}>${["","Montag","Dienstag","Mittwoch","Donnerstag","Freitag"][t]}</option>`).join("")}</select>
+    <input type="time" id="zv${i}" value="${u.von}" ${gesperrt?"disabled":""} style="flex:1.2 1 0;min-width:0"><span class="leise" id="zb${i}" style="flex:0 0 auto">bis ${plus90(u.von)}</span></div>`;}).join("");
+}
+function zeitenLesen(){
+  const z=[0,1].map(i=>{const von=$("#zv"+i).value;return {tag:+$("#zt"+i).value,von:von,bis:von?plus90(von):""};});
+  if(z.some(u=>!/^\d{2}:\d{2}$/.test(u.von)))return null;
+  return z.sort((a,b)=>a.tag-b.tag||minuten(a.von)-minuten(b.von));
+}
 
 /* ===== Hash-Kette ===== */
 function kern(e){const c={};Object.keys(e).sort().forEach(k=>{if(k!=="h")c[k]=e[k];});return JSON.stringify(c);}
@@ -270,7 +307,7 @@ function abzeichen(){
   let comeback=false;const ks=k.map(x=>x.ein.tag).sort();for(let i=1;i<ks.length;i++){if((zuDatum(ks[i])-zuDatum(ks[i-1]))/864e5>=10)comeback=true;}
   return [
     ["Erster Eintrag","Ein vollständiger Check-in und Check-out",k.length>=1],
-    ["Volle Woche","Beide Mathe-Tage einer Woche vollständig",Object.values(wochen).some(v=>v>=CFG.unterricht.length)],
+    ["Volle Woche","Beide Mathe-Tage einer Woche vollständig",Object.values(wochen).some(v=>v>=zeitenAm(heute()).length)],
     ["Heimspiel","Erster vollständiger Eintrag außerhalb des Unterrichts",k.some(x=>x.ein.ort==="anderswo")],
     ["Erste Station","Eine Station abgeschlossen",Object.values(st).includes("fertig")],
     ["Fünf am Stück","Serie von 5 Mathe-Tagen",su.best>=5],
@@ -315,6 +352,9 @@ function startseite(){
   <p class="leise">Wähl einen Vorschlag oder denk dir selbst einen Namen aus.</p>
   <div class="vorschlaege">${v.map(n=>`<button data-name="${esc(n)}">${esc(n)}</button>`).join("")}<button data-wuerfel="1">Andere Vorschläge</button></div>
   <label for="nm">Name deines Logs</label><input id="nm" maxlength="30" placeholder="z. B. Mission Vorklausur">
+  <label>Deine Mathe-Stunden laut Stundenplan</label>
+  ${LINK.zeiten?`<p class="leise klein">Von deiner Lehrkraft vorgegeben.</p>`:`<p class="leise klein">Wähl die beiden Doppelstunden Mathe aus. Später lassen sich die Zeiten nur bei einem neuen Stundenplan ändern.</p>`}
+  ${zeitenFormular(LINK.zeiten||CFG.unterricht,!!LINK.zeiten)}
   <div class="fehler" id="f"></div>
   <button class="haupt" data-start="1">Los geht's</button>
   <p class="leise klein">Du hast schon ein Log auf einem anderen Gerät? Unter „Mehr“ kannst du später deinen Sicherungscode einfügen.</p>
@@ -406,6 +446,10 @@ function gespraechSeite(){
 }
 function mehrSeite(){
   return `<div class="karte"><h2>Name deines Logs</h2><label for="nm">Name</label><input id="nm" maxlength="30" value="${esc(S.name)}"><div class="fehler" id="f"></div><button data-umbenennen="1">Speichern</button></div>
+  <div class="karte"><h2>Deine Mathe-Stunden</h2><p>${esc(zeitenText(zeitenAm(heute())))}</p><p class="leise klein">Klausur am ${datumKurz(CFG.klausur)}</p>
+  <details><summary class="leise">Zeiten ändern (nur bei neuem Stundenplan)</summary>
+  <p class="klein">Die Änderung wird in deinem Log mit Datum vermerkt und ist im Gespräch sichtbar. Frühere Einträge behalten ihren Lernort.</p>
+  ${zeitenFormular(LINK.zeiten||zeitenAm(heute()),!!LINK.zeiten)}<div class="fehler" id="fz"></div><button data-zeiten="1">Neue Zeiten speichern</button></details></div>
   <div class="karte"><h2>Sicherung</h2><p class="klein">Das Log liegt nur auf diesem Gerät, in diesem Browser. Wenn du den Verlauf löschst oder das Gerät wechselst, ist es weg. Kopier dir den Sicherungscode regelmäßig, zum Beispiel in OneNote.</p>
   <button data-export="1">Sicherungscode anzeigen</button><div id="ex"></div>
   <h3>Sicherungscode einfügen</h3><textarea id="im" placeholder="LL1:..."></textarea><div class="fehler" id="fi"></div><button data-import="1">Einfügen und ersetzen</button></div>
@@ -423,7 +467,9 @@ function lehrkraft(){
   <div class="leise">Angelegt am ${datumKurz(tagVon(new Date(S.seit)))} · ${S.e.length} Kettenglieder · Stand ${datumKurz(heute())}, ${uhrzeit(jetzt().toISOString())} Uhr</div></header>`;
   h+=`<div class="karte">${pr.length?`<div class="status schlecht">Log verändert</div><ul class="klein">${pr.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:`<div class="status gut">Kette intakt: keine Veränderung außerhalb der App erkennbar</div>`}
   ${uhren.length?`<div class="status mittel">Die Geräteuhr war zeitweise zurückgestellt (bemerkt am ${uhren.map(e=>datumKurz(e.tag)).join(", ")}). Einträge um diese Zeit genauer ansehen.</div>`:""}
-  <p class="leise klein">Die Prüfung erkennt Änderungen an gespeicherten Einträgen. Sie ersetzt nicht die Stichprobe im Gespräch.</p></div>`;
+  <p class="leise klein">Die Prüfung erkennt Änderungen an gespeicherten Einträgen. Sie ersetzt nicht die Stichprobe im Gespräch.</p>
+  <h3>Mathe-Stunden und Klausur</h3>${zeitenEintraege().map((e,i)=>`<p class="klein ${i?"status mittel":""}" style="${i?"font-weight:400":""}">${i?"Geändert":"Festgelegt"} am ${datumKurz(e.tag)}${e.link?" (per Kurslink)":" (selbst gewählt)"}: ${esc(zeitenText(e.zeiten))}</p>`).join("")||`<p class="klein">Standardzeiten: ${esc(zeitenText(CFG.unterricht))}</p>`}
+  <p class="klein">Klausur am ${datumKurz(CFG.klausur)}, Wechsel zu ${esc(CFG.bloecke[1].name)} am ${datumKurz(CFG.bloecke[1].von)}</p></div>`;
   const st=stationsStatus();
   CFG.bloecke.forEach(b=>{
     const v=vollstaendigkeit(b);
@@ -449,6 +495,7 @@ document.addEventListener("input",ev=>{
 });
 document.addEventListener("change",ev=>{
   const t=ev.target;
+  if(/^zv\d$/.test(t.id)&&t.value){const z=$("#zb"+t.id.slice(2));if(z)z.textContent="bis "+plus90(t.value);}
   if(t.id==="fe"){entwurf=entwurf||{};entwurf.fe=t.checked;}
   if(t.dataset.termin){S.termine=S.termine||{};S.termine[t.dataset.termin]=t.value;speichern();zeichnen();}
 });
@@ -457,7 +504,10 @@ document.addEventListener("click",ev=>{
   if(d.nav){ansicht=d.nav;zeichnen();scrollTo(0,0);return;}
   if(d.name){$("#nm").value=d.name;return;}
   if(d.wuerfel){const alt=$("#nm").value;zeichnen();$("#nm").value=alt;return;}
-  if(d.start){const n=$("#nm").value.trim();if(n.length<2)return fehler("Gib deinem Log einen Namen mit mindestens 2 Zeichen.");neu(n);ansicht="heute";zeichnen();toast("Dein Log ist angelegt");return;}
+  if(d.start){const n=$("#nm").value.trim();if(n.length<2)return fehler("Gib deinem Log einen Namen mit mindestens 2 Zeichen.");
+    const z=LINK.zeiten||zeitenLesen();if(!z)return fehler("Trag für beide Doppelstunden einen Beginn ein.");
+    neu(n);const ze={typ:"zeiten",zeiten:z,grund:"Einrichtung",ort:"anderswo"};if(LINK.klausur)ze.klausur=LINK.klausur;if(LINK.wechsel)ze.wechsel=LINK.wechsel;if(LINK.zeiten)ze.link=true;
+    anhaengen(ze);kursAnwenden();ansicht="heute";zeichnen();toast("Dein Log ist angelegt");return;}
   if(d.importstart){neu("Mein Log");ansicht="mehr";zeichnen();return;}
   if(d.ein){
     if(!uhrPruefen())return;
@@ -502,6 +552,12 @@ document.addEventListener("click",ev=>{
   if(d.lkzu){ansicht="gespraech";zeichnen();scrollTo(0,0);return;}
   if(d.stichprobe){const k=komplett();if(!k.length)return;const p=k[Math.floor(Math.random()*k.length)];lkMarkiert=p.ein.n;zeichnen();const el=$("#e"+p.ein.n);if(el)el.scrollIntoView({behavior:"smooth",block:"center"});return;}
   if(d.drucken){print();return;}
+  if(d.zeiten){
+    if(!uhrPruefen())return;const z=LINK.zeiten||zeitenLesen();if(!z)return fehler("Trag für beide Doppelstunden einen Beginn ein.","fz");
+    if(JSON.stringify(z)===JSON.stringify(zeitenAm(heute()))&&!LINK.klausur&&!LINK.wechsel)return fehler("Die Zeiten sind unverändert.","fz");
+    const ze={typ:"zeiten",zeiten:z,grund:"Änderung",ort:ortVon(jetzt())};if(LINK.klausur)ze.klausur=LINK.klausur;if(LINK.wechsel)ze.wechsel=LINK.wechsel;if(LINK.zeiten)ze.link=true;
+    const alt=zeitenEintraege().slice(-1)[0];if(alt&&!ze.klausur&&alt.klausur)ze.klausur=alt.klausur;if(alt&&!ze.wechsel&&alt.wechsel)ze.wechsel=alt.wechsel;
+    anhaengen(ze);kursAnwenden();zeichnen();toast("Neue Zeiten gespeichert");return;}
   if(d.umbenennen){const n=$("#nm").value.trim();if(n.length<2)return fehler("Mindestens 2 Zeichen.");S.name=n;speichern();zeichnen();toast("Name gespeichert");return;}
   if(d.export){const code="LL1:"+btoa(unescape(encodeURIComponent(JSON.stringify(S))));$("#ex").innerHTML=`<code class="sich" id="code">${esc(code)}</code><button data-kopieren="1">Kopieren</button>`;return;}
   if(d.kopieren){const t=$("#code").textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast("Kopiert"),()=>{const r=document.createRange();r.selectNodeContents($("#code"));getSelection().removeAllRanges();getSelection().addRange(r);toast("Markiert. Jetzt kopieren");});return;}
@@ -514,6 +570,7 @@ document.addEventListener("click",ev=>{
     return;
   }
 });
+kursAnwenden();
 // Zurückgestellte Uhr einmalig in der Kette vermerken
 (function(){
   if(!S)return;
