@@ -95,7 +95,7 @@ const CFG = {
   frei: [["2026-12-23","2027-01-06"], ["2027-02-08","2027-02-08"]], // Ferien, Rosenmontag
   bloecke: [
     {id:"A", name:"AS 2 Stochastik", von:"2027-01-07", bis:"2027-01-31", stationen:[
-      {id:"SA", name:"Startcheck AS 2", mat:"Startcheck AS 2", alle:true},
+      {id:"SA", name:"Startcheck AS 2", mat:"Startcheck AS 2, vor Station A1", alle:true},
       {id:"A1", name:"Grundbegriffe und Laplace", mat:"Wiederholung A1, zum Nachschlagen LS 2.1"},
       {id:"A2", name:"Baumdiagramm und Pfadregeln", mat:"Wiederholung A2, zum Nachschlagen LS 2.2 und 2.3"},
       {id:"A3", name:"Vierfeldertafel", mat:"Wiederholung A3, zum Nachschlagen LS 2.4 und 2.5"},
@@ -107,7 +107,7 @@ const CFG = {
       {id:"A9", name:"Generalprobe", mat:"Generalprobe AS 2", alle:true}
     ]},
     {id:"B", name:"AS 3 Analysis", von:"2027-02-01", bis:"2027-02-28", stationen:[
-      {id:"SB", name:"Startcheck AS 3", mat:"Startcheck AS 3", alle:true},
+      {id:"SB", name:"Startcheck AS 3", mat:"Startcheck AS 3, vor Übung 3.0", alle:true},
       {id:"B0", name:"Werkzeugkasten Terme", mat:"Übung 3.0"},
       {id:"B1", name:"Kosten, Erlös und Gewinn linear", mat:"LS 3.1"},
       {id:"B2", name:"Monopol und Erlösfunktion", mat:"LS 3.2"},
@@ -367,10 +367,15 @@ function stationOptionen(gewaehlt){
   const st=stationsStatus(),akt=aktuellerBlock();
   return CFG.bloecke.map(b=>`<optgroup label="${esc(b.name)}">${b.stationen.map(s=>`<option value="${s.id}" ${s.id===gewaehlt?"selected":""}>${esc(s.name)} (${esc(s.mat)})${st[s.id]==="fertig"?" ✓":""}</option>`).join("")}</optgroup>`).join("")+(akt?"":"");
 }
+function iosOhneHomescreen(){
+  const ios=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+  return ios&&!navigator.standalone&&!(window.matchMedia&&matchMedia("(display-mode: standalone)").matches);
+}
 function heuteSeite(){
   const offen=offenerCheckin(),ort=ortVon(jetzt());
   const heuteE=paare().filter(p=>p.ein.tag===heute());
   let h="";
+  if(iosOhneHomescreen())h+=`<div class="karte" style="border:3px solid var(--gelb)"><h2>Wichtig auf dem iPhone</h2><p>Safari löscht dein Log, wenn du die Seite 7 Tage nicht öffnest, zum Beispiel in den Ferien. Leg das Log deshalb auf deinen Home-Bildschirm: unten auf „Teilen“ tippen, dann „Zum Home-Bildschirm“. Öffne es ab dann nur noch über das neue Symbol.</p><p class="leise klein">Dein bisheriges Log bleibt dabei nicht automatisch erhalten. Kopier vorher unter „Mehr“ den Sicherungscode und füg ihn in der neuen App wieder ein.</p></div>`;
   if(!offen){
     const vorschlag=(()=>{const st=stationsStatus();const b=aktuellerBlock();const s=b.stationen.find(s=>st[s.id]==="arbeit")||b.stationen.find(s=>!st[s.id]);return s?s.id:b.stationen[0].id;})();
     h+=`<div class="karte"><h2>Check-in</h2><p><span class="ort ${ort}">${ORTNAME[ort]}</span> <span class="leise">${datumKurz(heute())}, ${uhrzeit(jetzt().toISOString())} Uhr</span></p>
