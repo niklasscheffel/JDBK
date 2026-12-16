@@ -64,8 +64,8 @@ textarea{min-height:84px;resize:vertical}
 .status.gut{background:var(--okbg);color:var(--ok)}
 .status.schlecht{background:var(--nobg);color:var(--no)}
 .status.mittel{background:var(--midbg);color:var(--mid)}
-nav.unten{position:fixed;left:0;right:0;bottom:0;background:rgba(10,44,67,.97);display:flex;justify-content:center;padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
-nav.unten button{flex:1;max-width:130px;background:none;border:0;color:#cfe0ee;font-size:14px;min-height:48px;font-weight:700;border-radius:12px}
+nav.unten{position:fixed;left:0;right:0;bottom:0;display:grid!important;grid-template-columns:repeat(auto-fit,minmax(4.9em,1fr));gap:2px;font-size:13px;background:rgba(10,44,67,.97);display:flex;justify-content:center;padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
+nav.unten button{background:none;border:0;color:#cfe0ee;font-size:inherit;min-height:44px;font-weight:700;border-radius:12px;padding:4px 2px;line-height:1.15;white-space:nowrap}
 nav.unten button.an{background:rgba(255,255,255,.14);color:#fff}
 table.tage{border-collapse:collapse;width:100%;font-size:15px}
 table.tage td,table.tage th{border:1px solid var(--linie);padding:4px 6px;text-align:left}
@@ -329,6 +329,7 @@ function nav(){
   if(!S||ansicht==="lk"){$("#nav").innerHTML="";$("#nav").style.display="none";return;}
   $("#nav").style.display="";
   const t=[["heute","Heute"],["stationen","Stationen"],["erfolge","Erfolge"],["gespraech","Gespräch"],["mehr","Mehr"]];
+  setTimeout(()=>{const n=$("#nav");$("#app").style.paddingBottom=(n.offsetHeight+24)+"px";},0);
   $("#nav").innerHTML=t.map(([k,n])=>`<button class="${ansicht===k?"an":""}" data-nav="${k}">${n}</button>`).join("");
 }
 function kopf(){
