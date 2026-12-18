@@ -87,12 +87,12 @@ code.sich{display:block;word-break:break-all;font-size:12px;background:var(--pil
 const CFG = {
   kuerzel: "lernlog-mathe-vk27",
   titel: "Lern-Log Mathe",
-  ziel: "Vorklausur am 1. März 2027",
-  klausur: "2027-03-01",
+  ziel: "Vorklausur am 8. März 2027",
+  klausur: "2027-03-08",
   // Wochentage 1 = Montag; Zeiten des Mathe-Unterrichts (Halbjahreswechsel hier anpassen)
   unterricht: [{tag:1, von:"07:45", bis:"09:15"}, {tag:3, von:"07:45", bis:"09:15"}],
   puffer: 15, // Minuten vor/nach dem Unterricht, die noch als Unterricht zählen
-  frei: [["2026-12-23","2027-01-06"], ["2027-02-04","2027-02-04"], ["2027-02-08","2027-02-08"]], // Ferien, päd. Halbtag, Rosenmontag
+  frei: [["2026-12-23","2027-01-06"], ["2027-02-04","2027-02-04"], ["2027-02-08","2027-02-08"], ["2027-03-01","2027-03-01"]], // Ferien, päd. Halbtag, Rosenmontag, päd. Tag
   bloecke: [
     {id:"A", name:"AS 2 Stochastik", von:"2027-01-07", bis:"2027-01-31", stationen:[
       {id:"SA", name:"Startcheck AS 2", mat:"Startcheck AS 2, vor Station A1", alle:true},
@@ -106,7 +106,7 @@ const CFG = {
       {id:"A8", name:"Kennzahlen und Intervalle", mat:"Wiederholung A8, zum Nachschlagen LS 2.12"},
       {id:"A9", name:"Generalprobe", mat:"Generalprobe AS 2", alle:true}
     ]},
-    {id:"B", name:"AS 3 Analysis", von:"2027-02-01", bis:"2027-02-28", stationen:[
+    {id:"B", name:"AS 3 Analysis", von:"2027-02-01", bis:"2027-03-07", stationen:[
       {id:"SB", name:"Startcheck AS 3", mat:"Startcheck AS 3, vor Übung 3.0", alle:true},
       {id:"B0", name:"Werkzeugkasten Terme", mat:"Übung 3.0"},
       {id:"B1", name:"Kosten, Erlös und Gewinn linear", mat:"LS 3.1"},
@@ -130,7 +130,7 @@ const CFG = {
     "Was kannst du jetzt, was du zu Beginn noch nicht sicher konntest?",
     "Welche Frage möchtest du im Lerncheck-Gespräch stellen oder klären?"
   ],
-  namen: ["My Path to Glory","Mission Vorklausur","Operation 1. März","Wahrscheinlich bestanden","Ableitung zum Erfolg","Log of Legends","Projekt Comeback","Zahlen, bitte","Kurs auf Klausur","Der Weg ist das Ziel","Stochastik? Kein Zufall.","Mein Matheplan"],
+  namen: ["My Path to Glory","Mission Vorklausur","Operation 8. März","Wahrscheinlich bestanden","Ableitung zum Erfolg","Log of Legends","Projekt Comeback","Zahlen, bitte","Kurs auf Klausur","Der Weg ist das Ziel","Stochastik? Kein Zufall.","Mein Matheplan"],
   level: [[0,"Startklar"],[40,"Auf Kurs"],[100,"Dranbleiben"],[180,"Routine"],[280,"Durchzug"],[400,"Klausurbereit"],[550,"Log-Legende"]]
 };
 
